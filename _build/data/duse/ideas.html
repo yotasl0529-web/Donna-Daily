@@ -6,101 +6,197 @@
 --serif:Georgia,"Times New Roman",Times,serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:56px}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--sans);overflow-wrap:break-word;padding-bottom:env(safe-area-inset-bottom)}
-a{color:inherit}p{margin:0 0 10px}
+a{color:inherit}p{margin:0 0 8px}img{max-width:100%;height:auto;display:block}
 :focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-.wrap{max-width:860px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left)) 0 max(16px,env(safe-area-inset-right))}
+.wrap{max-width:960px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left)) 0 max(16px,env(safe-area-inset-right))}
 .skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:40}
 .mast{border-top:4px solid var(--brand);border-bottom:1px solid var(--rule)}
 .mast .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 12px;min-height:52px}
 .logo{display:inline-flex;align-items:center;min-height:44px;font:900 23px/1 "Arial Black","Helvetica Neue",Arial,sans-serif;letter-spacing:-.8px;text-transform:uppercase;text-decoration:none;color:var(--ink);white-space:nowrap}
 .logo span{display:inline-block;background:var(--brand);color:#fff;padding:2px 5px;margin-left:4px;transform:skewX(-8deg)}
-.sub{font:italic 14px/1.3 var(--serif);color:var(--muted);padding:2px 0 8px;flex:1 0 100%}
+.sub{font:italic 14px/1.3 var(--serif);color:var(--muted);padding:0 0 8px;flex:1 0 100%}
 @media(min-width:700px){.mast .wrap{min-height:64px;flex-wrap:nowrap}.sub{flex:0 1 auto;padding:0;text-align:right}}
 nav.chips{position:sticky;top:0;z-index:20;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);background:#fff}
-nav.chips .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 2px}
+nav.chips .wrap{display:flex;justify-content:space-between;gap:0 2px}
 .chip{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 3px;font:600 15px/1.1 var(--sans);text-decoration:none;color:var(--ink);border-bottom:3px solid transparent;white-space:nowrap}
 .chip:hover{color:var(--red)}
 .chip[aria-current=page]{border-bottom-color:var(--red);color:var(--red);background:var(--soft)}
-@media(max-width:374px){.chip{font-size:13.5px;padding:0 1px}}
-.jd{margin:10px 0 0;border:1px solid var(--rule);border-radius:6px;padding:0 12px;background:var(--soft)}
-.jd>summary{display:flex;align-items:center;justify-content:space-between;min-height:48px;font:700 15px/1.2 var(--sans);cursor:pointer;list-style:none}
-.jd>summary::-webkit-details-marker{display:none}
-.jd>summary::after{content:"";width:8px;height:8px;border-right:2px solid var(--red);border-bottom:2px solid var(--red);transform:rotate(45deg) translateY(-2px)}
-.jd[open]>summary::after{transform:rotate(-135deg)}
-.jd .jumps{margin:0 0 12px}
-.edline{font:14px/1.4 var(--sans);color:var(--muted);padding:10px 0 4px}
-.kicker,.sec-label{font:700 12px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--red)}
+@media(max-width:374px){.chip{font-size:13.5px;padding:0 1px}.eras a{padding:6px 6px}.eras b{font-size:14px}}
+.kicker{font:700 12px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--red)}
 h1,h2,h3{font-family:var(--serif);font-weight:700;color:var(--ink)}
-h1.lead{font-size:clamp(30px,18px + 2.2vw,44px);line-height:1.1;letter-spacing:-.4px;margin:4px 0 8px}
-.deck{font:18px/1.5 var(--sans);margin:0 0 10px}
-h2.sec{font:700 13px/1.2 var(--sans);text-transform:uppercase;letter-spacing:.1em;margin:30px 0 0;padding:10px 0 8px;border-top:2px solid var(--ink);display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+h1.lead{font-size:clamp(30px,18px + 2.2vw,46px);line-height:1.08;letter-spacing:-.4px;margin:4px 0 8px}
+.deck{font:17px/1.45 var(--sans);margin:0 0 6px;color:#333}
+h2.sec{font:700 13px/1.2 var(--sans);text-transform:uppercase;letter-spacing:.1em;margin:32px 0 12px;padding:10px 0 0;border-top:2px solid var(--ink);display:flex;align-items:baseline;justify-content:space-between;gap:8px}
 h2.sec .count{font-weight:500;letter-spacing:.02em;text-transform:none;color:var(--muted);font-size:13px;white-space:nowrap}
-h2.era{font-size:24px;line-height:1.2;margin:4px 0 4px}
-.eradeck{color:var(--muted);font-size:16px;margin:0 0 6px}
-.jumps{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px;padding:0;list-style:none}
-.jumps a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border:1px solid #8a8a8a;border-radius:999px;font:600 14.5px/1.1 var(--sans);text-decoration:none;background:#fff}
-.jumps a:hover{border-color:var(--red);color:var(--red)}
-.jumps .n{color:var(--muted);font-weight:500;font-size:13px;margin-left:6px}
-ol.tl{list-style:none;margin:0;padding:0}
-.ev{display:grid;grid-template-columns:1fr;gap:2px 16px;padding:12px 0;border-bottom:1px solid var(--rule)}
-.ev .when{font:700 14px/1.3 var(--sans);color:var(--red)}
-.ev h3{font-size:20px;line-height:1.25;margin:0 0 4px}
-.ev p{font-size:16.5px;margin:0 0 4px}
-.pg{font:13.5px/1.4 var(--sans);color:var(--muted)}
-@media(min-width:700px){.ev{grid-template-columns:150px minmax(0,1fr)}.ev .when{padding-top:4px}}
-.lab{display:inline-block;font:700 11px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.06em;padding:1px 6px;border:1px solid #767676;border-radius:2px;color:var(--ink);vertical-align:2px;margin-right:6px}
+.pg{font:13px/1.4 var(--sans);color:var(--muted)}
+.lab{display:inline-block;font:700 11px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.06em;padding:1px 6px;border:1px solid #767676;border-radius:2px;color:var(--ink);vertical-align:2px;margin-right:6px;white-space:nowrap}
 .lab-claim{border-color:var(--red);color:var(--red)}
 .lab-you{background:var(--ink);border-color:var(--ink);color:#fff}
-.why{margin:10px 0;padding:2px 0 2px 12px;border-left:3px solid var(--red);font:16.5px/1.5 var(--serif);font-style:italic}
-.why .wl{display:block;font:700 11.5px/1.4 var(--sans);font-style:normal;text-transform:uppercase;letter-spacing:.07em;color:var(--red)}
-.card{padding:14px 0;border-bottom:1px solid var(--rule)}
-.card h3{font-size:21px;line-height:1.22;margin:2px 0 6px}
-.card p{font-size:16.5px}
-dl.who{margin:0}
-.who div{padding:10px 0;border-bottom:1px solid var(--rule)}
-.who dt{font:700 18px/1.3 var(--serif)}
-.who dd{margin:2px 0 0;font-size:16px}
-details.more{margin:4px 0 0;border-bottom:1px solid var(--rule)}
-details.more>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;font:700 19px/1.25 var(--serif);cursor:pointer;list-style:none;padding:6px 0}
-details.more>summary::-webkit-details-marker{display:none}
-details.more>summary::after{content:"";flex:0 0 auto;width:8px;height:8px;border-right:2px solid var(--red);border-bottom:2px solid var(--red);transform:rotate(45deg) translateY(-2px);margin-right:4px}
-details.more[open]>summary::after{transform:rotate(-135deg) translateY(-1px)}
-details.more .pg{display:block;font-weight:400}
-details.more .body{padding:0 0 10px}
-.note{padding:12px 14px;background:var(--soft);border-left:3px solid var(--ink);font-size:15.5px;margin:14px 0}
+/* chevron used by every <details> */
+.chev{flex:0 0 auto;width:9px;height:9px;border-right:2px solid var(--red);border-bottom:2px solid var(--red);transform:rotate(45deg);margin:0 6px 4px 8px;transition:transform .15s}
+details[open]>summary .chev{transform:rotate(-135deg);margin-bottom:-4px}
+summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 104px;grid-template-areas:'txt img' 'stats stats';gap:0 14px;align-items:start;padding:16px 0 4px}.hero>.txt{grid-area:txt}.hero>figure{grid-area:img}.hero>.stats{grid-area:stats}
+.hero figure{margin:0}
+.hero img{width:104px;aspect-ratio:3/4;object-fit:cover;object-position:50% 12%;border:1px solid var(--rule);filter:grayscale(1) contrast(1.05)}
+.hero figcaption{font:11.5px/1.35 var(--sans);color:var(--muted);margin-top:4px}
+.hero figcaption a{color:var(--muted)}
+@media(min-width:700px){.hero{grid-template-columns:minmax(0,1fr) 190px;grid-template-areas:'txt img' 'stats img';gap:0 28px}.hero img{width:190px}.hero>.stats{align-self:end}}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 4px}
+.stat{background:var(--soft);border-top:3px solid var(--red);padding:8px 10px 10px}
+.stat b{display:block;font:700 30px/1 var(--serif);color:var(--red)}
+.stat span{font:600 13px/1.25 var(--sans);color:#333}
+/* life rail */
+.railwrap{margin:22px 0 6px}
+.railhead{display:flex;justify-content:space-between;align-items:baseline;font:700 12px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px}
+.railhead span:last-child{font-weight:500;text-transform:none;letter-spacing:0;color:var(--muted)}
+.rail{display:flex;gap:2px;height:44px}
+.rail a{display:block;min-width:0;background:var(--c);position:relative}
+.rail a:hover{opacity:.85}
+.rail a i{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font:700 13px/1 var(--sans);font-style:normal;color:#fff}
+.ticks{position:relative;height:22px;font:700 13px/1 var(--serif);color:var(--ink);margin-top:5px}
+.ticks span{position:absolute;top:0;transform:translateX(-50%)}
+.ticks span:first-child{transform:none}.ticks span:last-child{transform:translateX(-100%)}
+.ticks span::before{content:"";position:absolute;left:50%;top:-6px;width:1px;height:5px;background:var(--ink)}
+.ticks span:first-child::before{left:0}.ticks span:last-child::before{left:auto;right:0}
+.eras{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.eras a{display:flex;flex-direction:column;justify-content:center;min-height:64px;padding:6px 8px;border:1px solid var(--rule);border-top:4px solid var(--c);text-decoration:none;background:#fff}
+.eras a:hover{background:var(--soft)}
+.eras b{font:700 15px/1.15 var(--serif)}
+.eras small{font:12px/1.3 var(--sans);color:var(--muted)}
+.eras .no{font:700 11px/1 var(--sans);color:var(--c);letter-spacing:.06em}.eras .cn{display:none}@media(min-width:700px){.eras .cn{display:inline}}
+@media(min-width:700px){.eras{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.eras a{min-height:70px;padding:8px 12px}.eras b{font-size:18px}.eras small{font-size:13px}}
+.tools{display:flex;justify-content:flex-end;margin:16px 0 0}
+.btn{min-height:44px;padding:0 14px;border-radius:4px;border:1px solid var(--ink);background:#fff;font:700 14.5px var(--sans);cursor:pointer;color:var(--ink)}
+.btn:hover{background:var(--soft)}
+.js-only{display:none}.js .js-only{display:inline-block}
+/* era band */
+.band{display:grid;grid-template-columns:62px minmax(0,1fr);gap:0 12px;align-items:center;margin:30px 0 4px;background:var(--soft);border-left:6px solid var(--c);padding:12px 12px 12px 10px}
+.band .num{font:700 44px/1 var(--serif);color:var(--c);text-align:center}
+.band .yr{font:700 14px/1.2 var(--sans);color:var(--c);letter-spacing:.02em}
+.band h2{font-size:23px;line-height:1.15;margin:2px 0 3px}
+.band p{font-size:15px;color:#333;margin:0}
+.band .cnt{font:12.5px/1.3 var(--sans);color:var(--muted);margin-top:4px}
+@media(min-width:700px){.band{grid-template-columns:90px minmax(0,1fr)}.band .num{font-size:60px}.band h2{font-size:28px}}
+/* spine */
+ol.tl{list-style:none;margin:0;padding:0 0 0 30px;position:relative}
+ol.tl::before{content:"";position:absolute;left:11px;top:6px;bottom:6px;width:3px;background:var(--c);opacity:.35;border-radius:2px}
+.ev{position:relative;border-bottom:1px solid var(--rule)}
+.ev summary{display:flex;align-items:center;gap:4px;min-height:52px;padding:8px 0}
+.ev summary::before{content:"";position:absolute;left:-25px;top:20px;width:11px;height:11px;border-radius:50%;background:#fff;border:3px solid var(--c)}
+.ev details[open] summary::before{background:var(--c)}
+.ev .st{flex:1 1 auto;min-width:0}
+.ev .when{display:block;font:700 13px/1.3 var(--sans);color:var(--c);letter-spacing:.01em}
+.ev .t{display:block;font:700 17.5px/1.25 var(--serif)}
+.ev .body{padding:0 0 12px}
+.ev .body p{font-size:16px;margin:0 0 6px;color:#222}
+@media(min-width:700px){.ev .st{display:grid;grid-template-columns:150px minmax(0,1fr);gap:12px;align-items:baseline}.ev .body{padding-left:162px}}
+/* places */
+.places{margin:26px 0 0;border:1px solid var(--rule);background:var(--soft)}
+.places>summary{display:flex;align-items:center;gap:10px;min-height:52px;padding:4px 12px;font:700 15.5px/1.2 var(--sans)}
+.places>summary .grow{flex:1}
+.places ul{list-style:none;margin:0;padding:0 12px 12px;display:flex;flex-wrap:wrap;gap:6px}
+.places a{display:inline-flex;align-items:center;gap:5px;min-height:44px;padding:0 11px 0 8px;border-radius:999px;background:#fff;border:1px solid #c9c9c9;font:600 14px/1 var(--sans);text-decoration:none}
+.places a svg{flex:0 0 auto}
+.places p{padding:0 12px 10px;margin:0;font-size:13px;color:var(--muted)}
+/* who's who */
+.who{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start}
+@media(min-width:700px){.who{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.who details{border:1px solid var(--rule);background:#fff}
+.who details[open]{background:var(--soft);border-color:#bdbdbd}
+.who summary{display:flex;align-items:center;gap:8px;min-height:56px;padding:6px 6px 6px 8px}
+.ini{flex:0 0 auto;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font:700 13px/1 var(--sans);color:#fff;background:var(--c,var(--red));letter-spacing:.02em}
+.who .nm{flex:1;min-width:0;font:700 14.5px/1.2 var(--serif)}
+.who .chev{margin-left:2px;width:7px;height:7px}
+.who p{font-size:14.5px;line-height:1.4;padding:0 10px 10px;margin:0}
+/* generic cards */
+.grid{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:700px){.grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{border:1px solid var(--rule);border-top:3px solid var(--red);background:#fff}
+.card.dark{border-top-color:var(--ink)}
+.card>summary,.card .hd{display:flex;align-items:center;gap:12px;min-height:60px;padding:10px 10px 10px 12px}
+.bign{flex:0 0 auto;font:700 34px/1 var(--serif);color:var(--red);min-width:44px;text-align:center}
+.card .ct{flex:1;min-width:0}
+.card .ct b{display:block;font:700 18px/1.22 var(--serif)}
+.card .body{padding:0 14px 12px 68px;font-size:16px}
+.card .body p{margin:0 0 6px}
+.card .line{font-size:15.5px;color:#333;margin:2px 0 2px}
+.ico{flex:0 0 auto;width:44px;height:44px;display:grid;place-items:center}
+/* big one-liner */
+.oneliner{margin:14px 0 6px;padding:16px 16px 16px 18px;background:var(--ink);color:#fff;position:relative}
+.oneliner .k{display:block;font:700 11.5px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:#ff9aa8;margin-bottom:6px}
+.oneliner q{display:block;font:700 21px/1.3 var(--serif);quotes:none}
+@media(min-width:700px){.oneliner q{font-size:26px}}
+/* arc steps */
+.arc{display:grid;grid-template-columns:1fr;gap:6px;margin:14px 0 4px;list-style:none;padding:0}
+.arc li{display:flex;align-items:center;gap:10px;padding:10px 12px;background:var(--soft);border-left:4px solid var(--c)}
+.arc .n{font:700 26px/1 var(--serif);color:var(--c);min-width:26px}
+.arc b{display:block;font:700 16.5px/1.2 var(--serif)}
+.arc small{font:12.5px/1.3 var(--sans);color:var(--muted)}
+@media(min-width:700px){.arc{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* coverage strip */
+.cov{margin:12px 0 4px}
+.cov svg{display:block;width:100%;height:40px}
+.covticks{position:relative;height:18px;font:700 12.5px/1 var(--sans);color:var(--muted);margin-top:3px}
+.covticks span{position:absolute;transform:translateX(-50%)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font:13.5px/1.4 var(--sans);color:#333;margin-top:4px}
+.legend i{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:5px;border:1px solid #999}
+/* life sections */
+.lband{margin:26px 0 0;border:1px solid var(--rule);border-top:4px solid var(--c)}
+.lband .top{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;align-items:center;padding:12px}
+.lband .rng{font:700 13px/1.1 var(--sans);color:#fff;background:var(--c);padding:8px 8px;text-align:center;min-width:72px}
+.lband .rng b{display:block;font:700 22px/1.05 var(--serif)}
+.lband h2{font-size:20px;line-height:1.2;margin:0}
+.lband .labs{grid-column:1/-1}
+.lband .take{margin:0 12px 10px;padding:2px 0 2px 12px;border-left:3px solid var(--red);font:italic 16px/1.45 var(--serif)}
+.lband .take .wl{display:block;font:700 11px/1.4 var(--sans);font-style:normal;text-transform:uppercase;letter-spacing:.07em;color:var(--red)}
+.lband details{border-top:1px solid var(--rule)}
+.lband details>summary{display:flex;align-items:center;justify-content:space-between;min-height:48px;padding:0 12px;font:700 14.5px/1.2 var(--sans);color:var(--red)}
+ul.pts{list-style:none;margin:0;padding:0 12px 10px}
+ul.pts li{position:relative;padding:7px 0 7px 22px;border-top:1px solid #eee;font-size:15.5px;line-height:1.45}
+ul.pts li::before{content:"";position:absolute;left:3px;top:15px;width:8px;height:8px;background:var(--c);transform:rotate(45deg)}
+.note{padding:12px 14px;background:var(--soft);border-left:3px solid var(--ink);font-size:15px;margin:14px 0}
 .note.red{border-left-color:var(--red)}
-ul.plain{padding-left:20px;margin:6px 0}ul.plain li{margin:4px 0;font-size:16.5px}
-footer{margin:36px 0 0;border-top:2px solid var(--ink);padding:14px 0 40px;font:14px/1.5 var(--sans);color:var(--muted)}
+.youband{display:flex;flex-direction:column;align-items:flex-start;gap:8px;background:var(--ink);color:#fff;padding:14px;margin:14px 0 4px}
+.youband p{margin:0;font-size:15px;line-height:1.45}
+.youband .lab-you{background:#fff;color:var(--ink);border-color:#fff}
+footer{margin:40px 0 0;border-top:2px solid var(--ink);padding:14px 0 70px;font:14px/1.5 var(--sans);color:var(--muted)}
 footer a{color:var(--red);font-weight:600}
-.top{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));min-height:44px;min-width:44px;padding:0 14px;border-radius:999px;border:1px solid var(--ink);background:#fff;font:700 14px var(--sans);color:var(--ink);text-decoration:none;display:none;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.15)}
-.top.on{display:inline-flex}
+.totop{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));min-height:44px;min-width:44px;padding:0 14px;border-radius:999px;border:1px solid var(--ink);background:#fff;font:700 14px var(--sans);color:var(--ink);text-decoration:none;display:none;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.15);z-index:30}
+.totop.on{display:inline-flex}
+@media(max-width:374px){.eras a{padding:6px}.eras b{font-size:14px;hyphens:manual}}
 </style></head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="mast"><div class="wrap"><a class="logo" href="index.html" aria-label="Duse Study, timeline">Duse<span>Study</span></a>
 <div class="sub">The Mystic in the Theatre · Eva Le Gallienne, 1966</div></div></header>
 <nav class="chips" aria-label="Sections"><div class="wrap"><a class="chip" href="index.html">Timeline</a><a class="chip" href="chapter-2.html">Ch. 2</a><a class="chip" href="life.html">Life</a><a class="chip" href="index.html#who">Who&#x27;s who</a><a class="chip" href="ideas.html" aria-current="page">Ideas</a><a class="chip" href="for-you.html">For you</a></div></nav>
-<main id="main"><div class="wrap"><div class="edline"><b>Key ideas</b> · one line each, with pages</div>
-<div class="kicker">Key ideas</div><h1 class="lead">The big ideas, one line each</h1>
-<h2 class="sec"><span>Ideas</span><span class="count">16</span></h2>
-<div class="card"><h3>The state of grace</h3><p>Total absorption in a role, first felt at 14 as Juliet; what she chased all her life, on stage and then inside herself.</p><div class="pg">Book pp. 15–16, 58–59</div></div>
-<div class="card"><h3>Self-naughting</h3><p>Getting the ego out of the way so something bigger can come through. The core of chapter 2.</p><div class="pg">Book pp. 19, 22</div></div>
-<div class="card"><h3>You need an ego to lose one</h3><p>Her fierce temper and pride weren&#x27;t the opposite of her greatness; they were the raw material.</p><div class="pg">Book pp. 19–20</div></div>
-<div class="card"><h3>Invisible technique</h3><p>Every moment looked brand new, yet was planned and barely changed night to night.</p><div class="pg">Book pp. 20–21</div></div>
-<div class="card"><h3>The &quot;something else&quot;</h3><p>A quality under her skill that audiences felt and couldn&#x27;t name.</p><div class="pg">Book p. 21</div></div>
-<div class="card"><h3>It is given to me</h3><p>She felt her best work came through her, not from her; she was its representative.</p><div class="pg">Book pp. 23–24</div></div>
-<div class="card"><h3>Let me serve</h3><p>Her prayer before playing; she kept acting in 1921 because she could still serve.</p><div class="pg">Book pp. 24, 62</div></div>
-<div class="card"><h3>Theatre as a sacred art</h3><p>Equal to music, painting and poetry, close to religion, meant to wake people up.</p><div class="pg">Book p. 18</div></div>
-<div class="card"><h3>Theatre is the hardest place to stay humble</h3><p>Applause, press, money and flattery tempt you to love your gifts and forget the giver.</p><div class="pg">Book pp. 22–23</div></div>
-<div class="card"><h3>Hard training = solid craft</h3><p>Her childhood on the road left no room for ego and gave her full command of craft by her mid-20s.</p><div class="pg">Book pp. 28–29</div></div>
-<div class="card"><h3>Be inspired, don&#x27;t copy</h3><p>Sarah Bernhardt freed her to be more herself, not to imitate.</p><div class="pg">Book pp. 35–36</div></div>
-<div class="card"><h3>&quot;I must work, I must learn!&quot;</h3><p>Her lifelong cry; success only made her work harder.</p><div class="pg">Book p. 37</div></div>
-<div class="card"><h3>&quot;From seven to eleven I belong to the public.&quot;</h3><p>Her private life was hers; judge her work.</p><div class="pg">Book pp. 42–43</div></div>
-<div class="card"><h3>Still small voice vs. army with banners</h3><p>Sarah won instantly; Duse slowly and more deeply.</p><div class="pg">Book pp. 50–51</div></div>
-<div class="card"><h3>Disenchantment</h3><p>She quit at 51 because her ideal of theatre outran what she could achieve, not because she failed.</p><div class="pg">Book pp. 58–59</div></div>
-<div class="card"><h3>Person vs. artist</h3><p>Capricious as a woman, always consistent as an artist; gossip and the work are kept apart.</p><div class="pg">Book pp. 23, 74</div></div>
+<main id="main"><div class="wrap"><div class="kicker" style="margin-top:16px">Key ideas</div><h1 class="lead">The big ideas</h1>
+<p class="deck">16 ideas from the book. Tap one for the one-line version.</p><div class="grid two" style="margin-top:14px">
+<details class="card"><summary><span class="bign">01</span><span class="ct"><b>The state of grace</b><span class="pg"><span class="lab">Book</span>pp. 15–16, 58–59</span></span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>Total absorption in a role, first felt at 14 as Juliet; what she chased all her life, on stage and then inside herself.</p></div></details>
+<details class="card"><summary><span class="bign">02</span><span class="ct"><b>Self-naughting</b><span class="pg"><span class="lab">Book</span>pp. 19, 22</span></span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>Getting the ego out of the way so something bigger can come through. The core of chapter 2.</p></div></details>
+<details class="card"><summary><span class="bign">03</span><span class="ct"><b>You need an ego to lose one</b><span class="pg"><span class="lab">Book</span>pp. 19–20</span></span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>Her fierce temper and pride weren&#x27;t the opposite of her greatness; they were the raw material.</p></div></details>
+<details class="card"><summary><span class="bign">04</span><span class="ct"><b>Invisible technique</b><span class="pg"><span class="lab">Book</span>pp. 20–21</span></span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>Every moment looked brand new, yet was planned and barely changed night to night.</p></div></details>
+<details class="card"><summary><span class="bign">05</span><span class="ct"><b>The &quot;something else&quot;</b><span class="pg"><span class="lab">Book</span>p. 21</span></span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>A quality under her skill that audiences felt and couldn&#x27;t name.</p></div></details>
+<details class="card"><summary><span class="bign">06</span><span class="ct"><b>It is given to me</b><span class="pg"><span class="lab">Book</span>pp. 23–24</span></span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>She felt her best work came through her, not from her; she was its representative.</p></div></details>
+<details class="card"><summary><span class="bign">07</span><span class="ct"><b>Let me serve</b><span class="pg"><span class="lab">Book</span>pp. 24, 62</span></span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>Her prayer before playing; she kept acting in 1921 because she could still serve.</p></div></details>
+<details class="card"><summary><span class="bign">08</span><span class="ct"><b>Theatre as a sacred art</b><span class="pg"><span class="lab">Book</span>p. 18</span></span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>Equal to music, painting and poetry, close to religion, meant to wake people up.</p></div></details>
+<details class="card"><summary><span class="bign">09</span><span class="ct"><b>Theatre is the hardest place to stay humble</b><span class="pg"><span class="lab">Book</span>pp. 22–23</span></span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>Applause, press, money and flattery tempt you to love your gifts and forget the giver.</p></div></details>
+<details class="card"><summary><span class="bign">10</span><span class="ct"><b>Hard training = solid craft</b><span class="pg"><span class="lab">Book</span>pp. 28–29</span></span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>Her childhood on the road left no room for ego and gave her full command of craft by her mid-20s.</p></div></details>
+<details class="card"><summary><span class="bign">11</span><span class="ct"><b>Be inspired, don&#x27;t copy</b><span class="pg"><span class="lab">Book</span>pp. 35–36</span></span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>Sarah Bernhardt freed her to be more herself, not to imitate.</p></div></details>
+<details class="card"><summary><span class="bign">12</span><span class="ct"><b>&quot;I must work, I must learn!&quot;</b><span class="pg"><span class="lab">Book</span>p. 37</span></span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>Her lifelong cry; success only made her work harder.</p></div></details>
+<details class="card"><summary><span class="bign">13</span><span class="ct"><b>&quot;From seven to eleven I belong to the public.&quot;</b><span class="pg"><span class="lab">Book</span>pp. 42–43</span></span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>Her private life was hers; judge her work.</p></div></details>
+<details class="card"><summary><span class="bign">14</span><span class="ct"><b>Still small voice vs. army with banners</b><span class="pg"><span class="lab">Book</span>pp. 50–51</span></span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>Sarah won instantly; Duse slowly and more deeply.</p></div></details>
+<details class="card"><summary><span class="bign">15</span><span class="ct"><b>Disenchantment</b><span class="pg"><span class="lab">Book</span>pp. 58–59</span></span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>She quit at 51 because her ideal of theatre outran what she could achieve, not because she failed.</p></div></details>
+<details class="card"><summary><span class="bign">16</span><span class="ct"><b>Person vs. artist</b><span class="pg"><span class="lab">Book</span>pp. 23, 74</span></span><span class="chev" aria-hidden="true"></span></summary><div class="body"><p>Capricious as a woman, always consistent as an artist; gossip and the work are kept apart.</p></div></details>
+</div>
 <footer><p><b>Personal study guide.</b> Original plain-language paraphrases written for Derek, not the book's text. Page numbers follow the 1966 edition as shown in Derek's Internet Archive copy. On later life entries (about pp. 42–69), a page number may be off by one from the printed page.</p>
 <p>Covers pp. 8–69 and 74–75 so far. Not yet sent: pp. 1–7, 70–73, and 76 to the end. <a href="for-you.html#gaps">What's missing</a></p>
-<p>Labels: <span class="lab">Book</span> Le Gallienne's account · <span class="lab lab-claim">Claim</span> someone else's claim the book reports · <span class="lab lab-you">For you</span> study-guide take, not the book.</p></footer>
-</div></main><a class="top" href="#main">Back to top</a><script>
-(function(){var b=document.querySelector('.top');if(!b)return;function f(){b.classList.toggle('on',window.scrollY>900)}window.addEventListener('scroll',f,{passive:true});f();})();
+<p>Labels: <span class="lab">Book</span> Le Gallienne's account · <span class="lab lab-claim">Claim</span> someone else's claim the book reports · <span class="lab lab-you">For you</span> study-guide take, not the book.</p>
+<p>Photo: Aimé Dupont, 1896. Library of Congress, via <a href="https://commons.wikimedia.org/wiki/File:Eleonora_Duse_cph.3a38654.jpg">Wikimedia Commons</a>. Public domain.</p></footer>
+</div></main><a class="totop" href="#main">Back to top</a><script>
+document.documentElement.classList.add('js');
+(function(){var b=document.querySelector('.totop');if(b){var f=function(){b.classList.toggle('on',window.scrollY>900)};window.addEventListener('scroll',f,{passive:true});f();}
+var t=document.getElementById('toggleall');if(t){t.addEventListener('click',function(){var d=document.querySelectorAll('ol.tl details'),o=t.getAttribute('aria-pressed')!=='true';d.forEach(function(x){x.open=o});t.setAttribute('aria-pressed',o);t.textContent=o?'Collapse all':'Open all entries';});}
+function openHash(){var h=location.hash&&document.getElementById(location.hash.slice(1));if(h&&h.tagName==='DETAILS')h.open=true;}window.addEventListener('hashchange',openHash);openHash();})();
 </script></body></html>
