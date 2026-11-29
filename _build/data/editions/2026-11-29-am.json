@@ -1,0 +1,1513 @@
+{
+ "id": "2026-11-29-am",
+ "kind": "edition",
+ "title": "Morning Edition",
+ "date": "2026-11-29",
+ "leadId": "w-israel",
+ "topIds": [
+  "us-love",
+  "cn-taiwan",
+  "ca-soccer",
+  "hk-fire",
+  "w-spain"
+ ],
+ "notes": [
+  "Morning Edition for Sunday, Nov. 29, 2026. Covers news since the Nov 28 morning edition.",
+  "Leading this morning: Benjamin Netanyahu’s offer to let rival Gadi Eisenkot serve first as Israel’s prime minister in a rotating unity government. Also: the death of Beach Boys co-founder Mike Love, the United Fidelity Bank failure, the rescheduled Macy’s parade, the Supreme Court’s upcoming assault-weapons arguments, the Manhattan Beach earthquake, Canada’s World Cup and Olympic qualification in women’s soccer, the UCP annual meeting in Alberta, World Aquatics moving events out of Montreal, a $1.45-million Chase the Ace win in Fort McPherson, the Blue Jays’ reported Adrián Morejón deal, a No. 3 alarm fire in Tsing Yi, new Hong Kong data breaches, the cause of the Tuen Mun scaffolding fire, Taiwan’s local election results and Beijing’s response, the J-35A’s arrival in Zhuhai, China’s civil service exam, a Sichuan zoo’s famous leopard, Spain’s general election, Myanmar air strikes, Bondi bravery awards and Spain’s Davis Cup semifinal win.",
+  "Updates on earlier stories: Taiwan’s local elections (Nov 28 edition reported a partial count), the Macy’s parade (Nov 25–28 editions covered the lineup, postponement and rescheduling), Canada’s CONCACAF W quarterfinal (Nov 28 edition reported it as scheduled), the Blue Jays’ off-season (Nov 28 edition reported the Taira and Chisholm deals), Hong Kong data breaches (Nov 28 edition reported SmartPLAY and Octopus) and the Tuen Mun fire (mentioned as minor in the Nov 28 edition).",
+  "Planned or scheduled, not confirmed when this edition was prepared: Spain’s election results (polls close at 8 PM local, 2 PM ET, Sunday, Nov. 29), the Davis Cup final (Sunday, Nov. 29, 9 AM ET), Hong Kong Labour Department scaffolding inspections (from Monday, Nov. 30), Canada vs. Mexico in the CONCACAF W semifinal (Tuesday, Dec. 1), Supreme Court arguments on assault-weapons bans (Wednesday, Dec. 2), Eisenkot’s coalition deadline (Dec. 6, extendable by 14 days) and the Zhuhai air show (Dec. 7–13). Rodrigo Duterte’s ICC trial, due to open Monday, Nov. 30, is not covered as a story because it has not started. The Morejón contract is reported, not announced. The Tsing Yi fire was still burning in the last updates read.",
+  "Photos appear on the lead and on 16 of 21 other stories. All are file photos of the people, places or kinds of scenes involved, not of the events reported here. Text-only where no suitable openly licensed photo was found or a photo would be inappropriate: the United Fidelity Bank failure, the Hong Kong data breaches, China’s civil service exam, the Sichuan leopard and the Myanmar air strikes.",
+  "Stories by region: U.S. 5, Canada 5, Hong Kong 3, China 4, World 5. Hong Kong has three and China four: other candidates found this morning were minor, repeats of earlier coverage or rested on a single report, and the South China Morning Post refused automated access, so the sections were not padded. Several stories rest on a single outlet, unnamed sources or state media; this is noted under each story’s sources."
+ ],
+ "provenance": [
+  "Compiled from the linked reporting, official releases and documents listed under each story; labels show whether a point is reported, an official statement or official figures, a claim, or rests on unnamed sources or state media.",
+  "Source pages were opened during this morning’s research between about 6:27 AM and 6:30 AM ET on Nov 29; each check time is the logged time that page was fetched. Photo licences were read from each Wikimedia Commons file page’s metadata in the same session.",
+  "Xinhua, China News Service and Global Times are Chinese state media; RTHK is Hong Kong’s government-funded broadcaster; ABC is Australia’s public broadcaster. Wire copy carried by another outlet (AP via PBS, CBC and Al Jazeera; AFP via HKFP and RTHK; Reuters via Al Jazeera) is marked with the agency’s name.",
+  "Access limits: the South China Morning Post, AP News (apnews.com) and the ATP Tour site refused automated fetches this morning, and one guessed CBC address returned “not found,” so they are not cited. AFP’s page opened normally at 6:29 AM ET but returned server errors to the link checker afterwards, so it is not cited either. These are access limits, not evidence of errors.",
+  "Figures differ between sources on Taiwan’s results (AP: DPP won nine of 22 localities; Al Jazeera: 10), Myanmar casualties (an AFP report read this morning gave higher figures than the BBC; AFP is not cited because its site later returned server errors) and China’s exam competition (about 97 approved applicants per post vs. about 76 test-takers per post, which measure different things); each is noted in the story. The AP report on the Morejón deal gives average-salary figures that do not match its total, so they are omitted."
+ ],
+ "stories": [
+  {
+   "id": "w-israel",
+   "region": "world",
+   "topic": "politics",
+   "ts": "2026-11-29T03:54",
+   "dateLabel": "Offer Nov 28, 2026; talks reported Nov 29, 2026",
+   "headline": "Netanyahu offers to let rival Gadi Eisenkot serve first as prime minister in a rotating unity government, and the two hold talks",
+   "deck": "Israeli Prime Minister Benjamin Netanyahu said on Saturday, Nov. 28, he would accept opposition leader Gadi Eisenkot serving first as prime minister in a national unity government, with Netanyahu as alternate prime minister. The two then held talks aimed at breaking the deadlock left by the Oct. 27 election, the BBC reported on Sunday, Nov. 29.",
+   "summary": "Israeli Prime Minister Benjamin Netanyahu said on Saturday, Nov. 28, he would accept opposition leader Gadi Eisenkot serving first as prime minister in a national unity government, with Netanyahu as alternate prime minister. The two then held talks aimed at breaking the deadlock left by the Oct. 27 election, the BBC reported on Sunday, Nov. 29. According to the BBC, Netanyahu’s bloc won 53 seats and Eisenkot’s four-party bloc 48 in the 120-seat Knesset, leaving both short of a majority; two Arab-led alliances won an unprecedented 19 seats, but all but one of the Jewish parties pledged before the vote not to govern with them. President Isaac Herzog gave Eisenkot, a former military chief who leads the centrist Yashar party, the task of forming a government; his deadline is Dec. 6, with a possible 14-day extension, CBC News reported. This week Eisenkot signed coalition deals with the left-wing Democrats and the right-wing Yisrael Beiteinu. Netanyahu said “the magnitude of the existential threat” obliged him to “put everything aside, including the principle of the largest party.” Eisenkot replied that if Likud was ready for genuine unity he would assess “the seriousness of its intentions over the next 24 hours,” and said Likud had not answered a detailed proposal he sent a week earlier.",
+   "why": "Netanyahu offering to go second is a sign of how close Eisenkot may be to a majority without him. A rotation deal would avoid another election but could return Netanyahu to the top job midway through the term; if talks fail and Eisenkot assembles his own coalition, Israel’s longest-serving leader would be out of office. Either way, the coming week helps decide who runs Israel’s policy on Gaza, the West Bank and its alliances.",
+   "label": "Reported",
+   "note": "Seat totals are from the BBC. The talks were described by the BBC; no outcome had been announced when this edition was prepared.",
+   "sources": [
+    {
+     "title": "Israeli leadership rivals hold talks to break election deadlock",
+     "site": "BBC News",
+     "date": "Nov 29, 2026",
+     "href": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo"
+    },
+    {
+     "title": "At risk of losing power, Israel’s Netanyahu offers to form unity government with rival",
+     "site": "CBC News",
+     "date": "Nov 28, 2026",
+     "href": "https://www.cbc.ca/news/world/netanyahu-eisenkot-israel-unity-government-9.7440662"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
+     "publisher": "BBC News",
+     "published": "Nov 29, 2026, 3:54 AM ET",
+     "checkedAt": "2026-11-29T06:27:11-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Netanyahu and Eisenkot held talks",
+      "Seat totals 53 and 48 of 120; Arab-led alliances 19",
+      "Rotation offer with Eisenkot first; Netanyahu and Eisenkot quotes",
+      "Deadline Dec. 6"
+     ]
+    },
+    {
+     "url": "https://www.cbc.ca/news/world/netanyahu-eisenkot-israel-unity-government-9.7440662",
+     "publisher": "CBC News",
+     "published": "Nov 28, 2026, 5:40 PM ET",
+     "checkedAt": "2026-11-29T06:27:12-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Netanyahu offer to go second in a rotation",
+      "Deadline Dec. 6 with possible 14-day extension",
+      "Eisenkot’s deals with the Democrats and Yisrael Beiteinu"
+     ],
+     "limits": [
+      "No byline in the fetched text; the photo is credited to Reuters, so the copy may be wire-based."
+     ]
+    }
+   ],
+   "image": {
+    "src": "img/2026-11-29-am/w-israel.webp",
+    "width": 800,
+    "height": 450,
+    "alt": "The Knesset, Israel’s parliament building, a low rectangular building with tall columns, seen from across a road with trees",
+    "caption": "The Knesset, Israel’s parliament, in Jerusalem, pictured in 2018.",
+    "credit": "Gary Todd",
+    "license": "CC0 (public domain)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Knesset_Israeli_Parliament_Building_%2841404895850%29.jpg",
+    "isFilePhoto": true,
+    "year": 2018
+   }
+  },
+  {
+   "id": "us-love",
+   "region": "us",
+   "topic": "culture",
+   "ts": "2026-11-29T01:29",
+   "dateLabel": "Died Nov 28, 2026; announced Nov 29",
+   "headline": "Mike Love, Beach Boys co-founder and lead voice of ‘California Girls,’ dies at 85",
+   "deck": "Mike Love, who co-founded the Beach Boys in 1961 and co-wrote hits including “Good Vibrations,” “I Get Around” and “California Girls,” died on Saturday evening, Nov. 28, surrounded by family, his publicist said. He was 85. No cause of death was given.",
+   "summary": "Mike Love, who co-founded the Beach Boys in 1961 and co-wrote hits including “Good Vibrations,” “I Get Around” and “California Girls,” died on Saturday evening, Nov. 28, surrounded by family, his publicist said. He was 85. No cause of death was given. “An American cultural icon, he will be remembered for his singular talent and inspiration to generations of musicians,” the statement said. Love formed the band with his cousins Brian, Dennis and Carl Wilson and their friend Al Jardine, and was its only constant member, the BBC reported. He sang lead on songs such as “Surfin’ U.S.A.” and “California Girls” and co-wrote the No. 1 hit “Kokomo,” NPR reported. He was also a contentious figure: in the 1990s he successfully sued Brian Wilson for songwriting credit on dozens of songs, and later leased the exclusive rights to tour under the band’s name, leading to a long legal fight with Jardine, according to the BBC. John Stamos, who has performed with the band since 1985, said it was “a privilege to have loved someone enough to hurt this much.”",
+   "why": "Brian Wilson’s studio work is the Beach Boys critics celebrate, but Love was the frontman who kept those songs in front of live audiences for six decades. His fights over writing credit and the band’s name are also a lasting lesson in how much authorship and ownership matter in a creative partnership.",
+   "label": "Reported",
+   "sources": [
+    {
+     "title": "Beach Boys co-founder Mike Love dies",
+     "site": "NPR",
+     "date": "Nov 29, 2026",
+     "href": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit"
+    },
+    {
+     "title": "The Beach Boys co-founder Mike Love dies aged 85",
+     "site": "BBC News",
+     "date": "Nov 29, 2026",
+     "href": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
+     "publisher": "NPR",
+     "published": "Nov 29, 2026, 1:29 AM ET",
+     "checkedAt": "2026-11-29T06:27:14-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Died Saturday night aged 85; publicist statement; no cause given",
+      "Songs co-written and sung",
+      "Lead vocals; co-wrote No. 1 hit ‘Kokomo’"
+     ]
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo",
+     "publisher": "BBC News",
+     "published": "Nov 29, 2026, 12:27 AM ET",
+     "checkedAt": "2026-11-29T06:27:15-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Died Saturday evening surrounded by family",
+      "Founding members; only constant member",
+      "1990s lawsuit over credits; touring-rights dispute with Jardine",
+      "Stamos tribute"
+     ]
+    }
+   ],
+   "image": {
+    "src": "img/2026-11-29-am/us-love.webp",
+    "width": 800,
+    "height": 450,
+    "alt": "Mike Love in a cap and a bright floral shirt singing into a microphone on a concert stage, one arm raised",
+    "caption": "Mike Love performing at the City Stages festival in Birmingham, Alabama, in 2006.",
+    "credit": "Brian Peters",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Mike_Love.jpg",
+    "isFilePhoto": true,
+    "year": 2006
+   }
+  },
+  {
+   "id": "us-bank",
+   "region": "us",
+   "topic": "business",
+   "ts": "2026-11-28T21:03",
+   "dateLabel": "Bank closed Nov 27, 2026; reported Nov 28",
+   "headline": "Regulators close Indiana’s United Fidelity Bank in the largest U.S. bank failure since 2024; First Citizens takes over its deposits",
+   "deck": "Federal regulators closed United Fidelity Bank of Evansville, Indiana, on Friday, Nov. 27, and the FDIC arranged for First Citizens Bank to take over substantially all of its deposits and assets. Depositors keep their money and insurance coverage, the FDIC said.",
+   "summary": "Federal regulators closed United Fidelity Bank of Evansville, Indiana, on Friday, Nov. 27, and the FDIC arranged for First Citizens Bank to take over substantially all of its deposits and assets. Depositors keep their money and insurance coverage, the FDIC said. The Office of the Comptroller of the Currency closed the bank after finding it was “likely to be unable to pay its obligations or meet its depositors’ demands,” NPR reported. As of Sept. 30, United Fidelity had about $5.9 billion in total assets and $5.4 billion in deposits; the FDIC estimates the failure will cost its Deposit Insurance Fund $1.83 billion. Its 22 branches in Indiana, Illinois, Florida, Colorado and the U.S. Virgin Islands reopen as First Citizens branches. NPR, citing the FDIC, reports it is the seventh U.S. bank failure this year and the largest since 2024. First Citizens, of Raleigh, N.C., also took over Silicon Valley Bank in 2023. Indiana Sen. Jim Banks said he would be briefed on the failure on Monday, Nov. 30.",
+   "why": "Deposit insurance worked as designed — no depositor lost money — but a $1.83 billion cost to the insurance fund and a seventh failure this year show that pressure on regional banks has not gone away. Expect questions in Congress about why supervisors did not act sooner.",
+   "label": "Official statement + Reported",
+   "sources": [
+    {
+     "title": "Federal regulators close United Fidelity in biggest U.S. bank closure since 2024",
+     "site": "NPR",
+     "date": "Nov 28, 2026",
+     "href": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens"
+    },
+    {
+     "title": "First-Citizens Bank & Trust Company assumes substantially all deposits and purchases substantially all assets of United Fidelity Bank, fsb (press release)",
+     "site": "FDIC",
+     "date": "Nov 27, 2026",
+     "href": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+     "publisher": "NPR",
+     "published": "Nov 28, 2026, 9:03 PM ET",
+     "checkedAt": "2026-11-29T06:27:14-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "OCC finding quoted",
+      "Seventh failure this year and largest since 2024, citing the FDIC",
+      "First Citizens previously acquired SVB",
+      "Sen. Banks briefing Monday"
+     ]
+    },
+    {
+     "url": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes",
+     "publisher": "Federal Deposit Insurance Corporation",
+     "published": "Nov 27, 2026",
+     "checkedAt": "2026-11-29T06:29:03-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Closed by the OCC; FDIC receiver; First Citizens assumes substantially all deposits",
+      "$5.9B assets, $5.4B deposits as of Sept. 30",
+      "Estimated $1.83B cost to the Deposit Insurance Fund",
+      "22 branches in four states and the U.S. Virgin Islands"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "us-parade",
+   "region": "us",
+   "topic": "culture",
+   "ts": "2026-11-28T12:21",
+   "dateLabel": "Parade held Nov 28, 2026 (update to the Nov 25–28 editions)",
+   "headline": "Macy’s 100th Thanksgiving Day Parade finally marches on Saturday, two days late, after the first weather postponement in its history",
+   "deck": "The 100th Macy’s Thanksgiving Day Parade stepped off in Manhattan on Saturday morning, Nov. 28, with the balloons, floats and most of the performers booked for Thursday, after a powerful storm forced the first postponement in the parade’s history.",
+   "summary": "The 100th Macy’s Thanksgiving Day Parade stepped off in Manhattan on Saturday morning, Nov. 28, with the balloons, floats and most of the performers booked for Thursday, after a powerful storm forced the first postponement in the parade’s history. LL Cool J and Gloria Gaynor were added to a lineup that included Queen Latifah and Keke Palmer, AP reported. The BBC said sizeable crowds turned out and the parade ran without rain; nine marching bands took part, and historic balloons including Felix the Cat (first seen in 1927) and Underdog returned. The parade began in 1924 but was cancelled from 1942 to 1944 during the Second World War, which is why 2026 marked its 100th edition. Some visiting bands had to raise tens or even hundreds of thousands of dollars to extend their stay in New York, AP reported; the Pride of Pearland band from Texas stayed thanks to community fundraising. “The safety of our participants, the safety of our guests … is our priority,” said Will Coss, executive producer of Macy’s Studios.",
+   "why": "The do-over shows how fragile a giant live show is: one storm turned a fixed date into a scramble over hotel nights and fundraising for school bands. It also kept the centennial intact — the parade ran with its full cast rather than a scaled-back version on a stormy Thursday.",
+   "label": "Reported",
+   "note": "Follows the Nov 25 edition (lineup), the Nov 26–27 editions (postponement) and the Nov 28 edition (rescheduled for Saturday).",
+   "sources": [
+    {
+     "title": "Postponed Macy’s 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns (AP)",
+     "site": "PBS News",
+     "date": "Nov 28, 2026",
+     "href": "https://www.pbs.org/newshour/nation/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1000-clowns"
+    },
+    {
+     "title": "Macy’s Thanksgiving Day Parade returns for 100th year, days after postponement",
+     "site": "BBC News",
+     "date": "Nov 28, 2026",
+     "href": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://www.pbs.org/newshour/nation/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1000-clowns",
+     "publisher": "PBS News (Associated Press)",
+     "published": "Nov 28, 2026, 12:21 PM ET",
+     "checkedAt": "2026-11-29T06:27:14-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Parade stepped off Saturday morning with same balloons and floats",
+      "LL Cool J and Gloria Gaynor added",
+      "Bands raised money to stay; Will Coss quote"
+     ],
+     "limits": [
+      "Associated Press copy carried by PBS."
+     ]
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po",
+     "publisher": "BBC News",
+     "published": "Nov 28, 2026, 2:54 PM ET",
+     "checkedAt": "2026-11-29T06:27:15-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Parade went ahead Saturday without rain; sizeable crowds",
+      "Nine marching bands; Felix the Cat and Underdog returned",
+      "Cancelled 1942–44, so 2026 is the 100th parade"
+     ]
+    }
+   ],
+   "image": {
+    "src": "img/2026-11-29-am/us-parade.webp",
+    "width": 800,
+    "height": 450,
+    "alt": "Workers in blue jackets secure a large balloon under green netting on a New York street at night",
+    "caption": "Workers inflating a balloon on the Upper West Side the night before the 2018 Macy’s Thanksgiving Day Parade.",
+    "credit": "Rhododendrites",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Macy%27s_parade_balloon_inflation_%2811698%29.jpg",
+    "isFilePhoto": true,
+    "year": 2018
+   }
+  },
+  {
+   "id": "us-scotus",
+   "region": "us",
+   "topic": "politics",
+   "ts": "2026-11-28T17:57",
+   "dateLabel": "Arguments scheduled for Wed, Dec 2, 2026",
+   "headline": "Supreme Court is set to hear arguments Wednesday on whether bans on AR-15-style rifles violate the Second Amendment",
+   "deck": "The Supreme Court is scheduled to hear arguments on Wednesday, Dec. 2, in consolidated challenges to assault-weapons bans in Cook County, Illinois, and Connecticut — a case one gun-rights advocate calls “the Super Bowl of gun rights.”",
+   "summary": "The Supreme Court is scheduled to hear arguments on Wednesday, Dec. 2, in consolidated challenges to assault-weapons bans in Cook County, Illinois, and Connecticut — a case one gun-rights advocate calls “the Super Bowl of gun rights.” The question, as summarized by SCOTUSblog, is whether the Second and 14th Amendments guarantee a right to possess AR-15-platform and similar semiautomatic rifles (No. 25-238, listed by SCOTUSblog as Khaya v. Cook County, consolidated with Grant v. Higgins, No. 25-566). About a dozen states have similar bans, covering cities including New York, Los Angeles and Chicago, AP reported; a federal law restricting the guns’ sale expired in 2004. The Trump administration backs the challengers, who argue it is unconstitutional to ban the country’s most widely owned rifle. Defenders say the guns were designed as weapons of war. Nicole Hockley, whose son was killed at Sandy Hook Elementary School in 2012, is among relatives and survivors of mass shootings travelling to Washington for the arguments.",
+   "why": "A ruling against the bans could sweep away laws in about a dozen states at once, including New York’s; a ruling for them would confirm states can keep regulating these rifles. The justices’ questions on Wednesday will be the first real signal of which way the court is leaning.",
+   "label": "Reported",
+   "note": "A decision is not expected on the day of the arguments. A SCOTUSblog headline dated Nov 24 says the court deferred a decision on whether to dismiss a major gun case; that article was not opened in this run, so this edition does not say how it affects Wednesday’s schedule.",
+   "sources": [
+    {
+     "title": "The Supreme Court will decide whether assault weapons bans violate the Second Amendment (AP)",
+     "site": "PBS News",
+     "date": "Nov 28, 2026",
+     "href": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment"
+    },
+    {
+     "title": "Khaya v. Cook County (25-238), case page",
+     "site": "SCOTUSblog",
+     "date": "updated Nov 23, 2026",
+     "href": "https://www.scotusblog.com/cases/viramontes-v-cook-county/"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment",
+     "publisher": "PBS News (Associated Press)",
+     "published": "Nov 28, 2026, 5:57 PM ET",
+     "checkedAt": "2026-11-29T06:27:14-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Arguments Wednesday over state and local bans",
+      "About a dozen states; New York, Los Angeles, Chicago",
+      "Federal law expired 2004; Trump administration backs challengers",
+      "Hockley and other families travelling to Washington"
+     ],
+     "limits": [
+      "Associated Press copy carried by PBS; apnews.com refused the automated fetch."
+     ]
+    },
+    {
+     "url": "https://www.scotusblog.com/cases/viramontes-v-cook-county/",
+     "publisher": "SCOTUSblog",
+     "published": "case page updated Nov 23, 2026",
+     "checkedAt": "2026-11-29T06:29:03-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Docket 25-238 consolidated with Grant v. Higgins (25-566)",
+      "Argument Dec 2, 2026",
+      "Question presented"
+     ],
+     "limits": [
+      "The page URL uses the earlier case name (Viramontes); the page title lists Khaya v. Cook County."
+     ]
+    }
+   ],
+   "image": {
+    "src": "img/2026-11-29-am/us-scotus.webp",
+    "width": 800,
+    "height": 450,
+    "alt": "The white marble front of the U.S. Supreme Court building with its columns and steps under a blue sky",
+    "caption": "The U.S. Supreme Court building in Washington, pictured in 2007.",
+    "credit": "Kjetil Ree",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:US_Supreme_Court.JPG",
+    "isFilePhoto": true,
+    "year": 2007
+   }
+  },
+  {
+   "id": "us-quake",
+   "region": "us",
+   "topic": "human",
+   "ts": "2026-11-28T12:30",
+   "dateLabel": "Nov 28, 2026, 9:30 AM PT (12:30 PM ET)",
+   "headline": "Magnitude 5.0 earthquake off Manhattan Beach jolts Los Angeles area, sending a store’s wine bottles crashing; no injuries reported",
+   "deck": "A magnitude 5.0 earthquake struck just off Manhattan Beach, California, on Saturday morning, Nov. 28, followed by dozens of aftershocks, according to the U.S. Geological Survey and the BBC. The Los Angeles Fire Department reported no injuries or structural damage.",
+   "summary": "A magnitude 5.0 earthquake struck just off Manhattan Beach, California, on Saturday morning, Nov. 28, followed by dozens of aftershocks, according to the U.S. Geological Survey and the BBC. The Los Angeles Fire Department reported no injuries or structural damage. USGS data list the main quake at 9:30 a.m. local time, about 5 km southwest of Manhattan Beach, and a magnitude 4.5 aftershock about two hours later. At Boccato’s Groceries in nearby Hermosa Beach, hundreds of bottles crashed to the floor in the quake and again in an aftershock, a loss of around $45,000 to $50,000, a store representative told the BBC. At Los Angeles International Airport, windows shattered, part of a terminal walkway was closed, and an air traffic controller told a Delta flight to abort its landing as the shaking began. The BBC said it had been more than a decade since the area felt shaking of that size.",
+   "why": "Nobody was hurt, but a moderate quake right off a dense coastline is a free rehearsal: shattered airport windows and unsecured store shelves show what a larger one could do. It is a good prompt for anyone in quake country to strap down heavy shelves and check an emergency kit.",
+   "label": "Reported + Official figures",
+   "sources": [
+    {
+     "title": "‘We lost a lot’: Thousands of dollars of wine shatters on shop floor in LA earthquake",
+     "site": "BBC News",
+     "date": "Nov 28, 2026",
+     "href": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo"
+    },
+    {
+     "title": "M 5.0 – 5 km SW of Manhattan Beach, CA (event page)",
+     "site": "U.S. Geological Survey",
+     "date": "Nov 28, 2026",
+     "href": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo",
+     "publisher": "BBC News",
+     "published": "Nov 28, 2026, 9:00 PM ET",
+     "checkedAt": "2026-11-29T06:27:11-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Magnitude 5.0 off Manhattan Beach Saturday morning; more than 40 aftershocks",
+      "LAFD: no injuries or structural damage",
+      "Store losses; LAX windows and aborted Delta landing"
+     ]
+    },
+    {
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
+     "publisher": "U.S. Geological Survey",
+     "published": "Nov 28, 2026",
+     "checkedAt": "2026-11-29T06:29:03-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "M 5.0, 5 km SW of Manhattan Beach at 17:30 UTC (9:30 AM PT)",
+      "M 4.5 aftershock 7 km WSW of Manhattan Beach at 19:41 UTC"
+     ],
+     "limits": [
+      "The event page is built with JavaScript; magnitudes and times were read from the USGS public event feed in the same session."
+     ]
+    }
+   ],
+   "image": {
+    "src": "img/2026-11-29-am/us-quake.webp",
+    "width": 800,
+    "height": 450,
+    "alt": "Manhattan Beach Pier stretching out over the ocean from a wide sandy beach under a cloudy sky",
+    "caption": "Manhattan Beach and its pier, south-west of downtown Los Angeles, pictured in 2007.",
+    "credit": "Paul Hamilton",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Manhattan_Beach_and_Pier_%281251680654%29.jpg",
+    "isFilePhoto": true,
+    "year": 2007
+   }
+  },
+  {
+   "id": "ca-soccer",
+   "region": "ca",
+   "topic": "sports",
+   "ts": "2026-11-28T14:57",
+   "dateLabel": "Match played Nov 28, 2026 (update to the Nov 28 edition)",
+   "headline": "Canada’s women beat Panama 4–0 to qualify for both the 2027 World Cup and the LA 2028 Olympics",
+   "deck": "Canada’s women’s soccer team beat Panama 4–0 in the CONCACAF W Championship quarterfinals in Mansfield, Texas, on Saturday, Nov. 28, earning berths at the 2027 Women’s World Cup in Brazil and the 2028 Los Angeles Olympics.",
+   "summary": "Canada’s women’s soccer team beat Panama 4–0 in the CONCACAF W Championship quarterfinals in Mansfield, Texas, on Saturday, Nov. 28, earning berths at the 2027 Women’s World Cup in Brazil and the 2028 Los Angeles Olympics. Evelyne Viens scored twice, with Shelina Zadorsky and teenager Annabelle Chukwu adding a goal each, CBC Sports and Al Jazeera (citing AP and Reuters) reported. All four quarterfinal winners qualify for the World Cup, and the three semifinalists other than the U.S., which qualifies for the Olympics as host, earn Olympic places. “It’s a moment to celebrate, right?” said head coach Casey Stoney, adding that her team now has “seven months to the next World Cup” to plan. Canada, ranked ninth in the world, won Olympic gold in 2021 but went out in the group stage of the 2023 World Cup. Canada is scheduled to play Mexico in the semifinals on Tuesday, Dec. 1; Mexico beat Haiti 4–2 to reach its first World Cup since 2015. The final is scheduled for Dec. 5.",
+   "why": "Qualifying early gives Stoney a full seven months to build a roster rather than scrambling through playoffs — and, as she said, to push players who aren’t getting club minutes. It also locks in a home-continent Olympics in LA for a program trying to recover from its 2023 World Cup exit and the 2024 Paris drone-spying scandal.",
+   "label": "Reported",
+   "note": "Follows the Nov 28 edition, which reported the match as scheduled. Al Jazeera spells the teenager’s first name “Anabelle”; CBC uses “Annabelle.”",
+   "sources": [
+    {
+     "title": "Canadian women’s soccer team secures Olympic, World Cup berths after defeating Panama",
+     "site": "CBC Sports",
+     "date": "Nov 28, 2026",
+     "href": "https://www.cbc.ca/sports/soccer/concacaf-women-canada-panama-quarterfinal-soccer-november-28-9.7438231"
+    },
+    {
+     "title": "Mexico and Canada women’s football teams qualify for World Cup, LA Olympics (AP and Reuters)",
+     "site": "Al Jazeera",
+     "date": "Nov 29, 2026",
+     "href": "https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://www.cbc.ca/sports/soccer/concacaf-women-canada-panama-quarterfinal-soccer-november-28-9.7438231",
+     "publisher": "CBC Sports",
+     "published": "Nov 28, 2026, 2:57 PM ET",
+     "checkedAt": "2026-11-29T06:27:25-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "4–0 win over Panama in Mansfield, Texas",
+      "Berths at 2027 World Cup and LA 2028",
+      "Stoney quotes; ninth-ranked; 2021 gold, 2023 group exit",
+      "Semifinal vs Mexico Tuesday; final Dec. 5"
+     ]
+    },
+    {
+     "url": "https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics",
+     "publisher": "Al Jazeera (AP and Reuters)",
+     "published": "Nov 29, 2026, 3:45 AM ET",
+     "checkedAt": "2026-11-29T06:27:11-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Viens two goals; Zadorsky and Chukwu one each",
+      "Qualification rules for World Cup and Olympics",
+      "Mexico beat Haiti 4–2; first World Cup since 2015; semifinal vs Canada Tuesday"
+     ],
+     "limits": [
+      "Wire copy from AP and Reuters."
+     ]
+    }
+   ],
+   "image": {
+    "src": "img/2026-11-29-am/ca-soccer.webp",
+    "width": 800,
+    "height": 450,
+    "alt": "Canada women’s national team players in red warming up with soccer balls on a green pitch",
+    "caption": "Canada’s women’s national team warming up before a match against New Zealand in October 2021.",
+    "credit": "Douglas O'Brien",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Canada_vs_New_Zealand_women%27s_soccer_20211023_KP020146_%2851668021366%29.jpg",
+    "isFilePhoto": true,
+    "year": 2021
+   }
+  },
+  {
+   "id": "ca-alberta",
+   "region": "ca",
+   "topic": "politics",
+   "ts": "2026-11-28T15:53",
+   "dateLabel": "Nov 28, 2026",
+   "headline": "Smith’s ‘unity’ slate sweeps the UCP board as separatists vent, and the premier walks back a minister’s abortion ‘review’ remarks",
+   "deck": "Candidates backing Alberta Premier Danielle Smith’s call for party unity won all eight open board seats at the United Conservative Party’s annual general meeting in Calgary on Saturday, Nov. 28, CBC News reported. The same day, Smith narrowed a health minister’s comments about a “review” of abortion services.",
+   "summary": "Candidates backing Alberta Premier Danielle Smith’s call for party unity won all eight open board seats at the United Conservative Party’s annual general meeting in Calgary on Saturday, Nov. 28, CBC News reported. The same day, Smith narrowed a health minister’s comments about a “review” of abortion services. In her speech, Smith warned that if the party was not unified it would “lose government”; she was met with scattered boos and some attendees held up cards reading “I voted for Option #2,” the separation option in October’s referendum, in which roughly 75 per cent of Albertans voted to remain in Canada. Separation advocate Mitch Sylvestre told Radio-Canada the weekend “did not unify this group.” Separately, Health Minister Adriana LaGrange told members on Friday that a review was ongoing and that abortion was “unfortunately” federally protected. On Saturday Smith said members had raised concerns only about “very rare, late-stage third-trimester abortions,” and LaGrange’s spokesperson said she was looking into whether such procedures occur in Alberta. The Opposition NDP said access is already limited in many rural communities.",
+   "why": "The board sweep gives Smith control of her party’s machinery after a referendum that went against the separatist wing, but the boos show that wing hasn’t left. The abortion episode shows how quickly a remark to party members can become a province-wide controversy — and how carefully the premier is trying to contain it.",
+   "label": "Reported",
+   "note": "Both reports are from CBC News; no second outlet was checked this morning, so this rests on a single news organization.",
+   "sources": [
+    {
+     "title": "Clean sweep for ‘unity’ candidates at UCP annual general meeting",
+     "site": "CBC News",
+     "date": "Nov 28, 2026",
+     "href": "https://www.cbc.ca/news/canada/calgary/alberta-premier-danielle-smith-ucp-separation-agm-9.7440390"
+    },
+    {
+     "title": "Danielle Smith walks back health minister’s comments on abortion ‘review’",
+     "site": "CBC News",
+     "date": "Nov 28, 2026",
+     "href": "https://www.cbc.ca/news/canada/calgary/danielle-smith-walks-back-health-minister-s-comments-on-abortion-review-9.7440565"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://www.cbc.ca/news/canada/calgary/alberta-premier-danielle-smith-ucp-separation-agm-9.7440390",
+     "publisher": "CBC News",
+     "published": "Nov 28, 2026, 1:24 PM ET",
+     "checkedAt": "2026-11-29T06:27:11-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Unity slate won all eight open board seats",
+      "Smith speech quotes; boos; ‘Option #2’ cards",
+      "About 75 per cent voted to remain in October referendum",
+      "Sylvestre quote to Radio-Canada"
+     ],
+     "limits": [
+      "Single outlet."
+     ]
+    },
+    {
+     "url": "https://www.cbc.ca/news/canada/calgary/danielle-smith-walks-back-health-minister-s-comments-on-abortion-review-9.7440565",
+     "publisher": "CBC News",
+     "published": "Nov 28, 2026, 3:53 PM ET",
+     "checkedAt": "2026-11-29T06:27:12-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "LaGrange remarks Friday about a review",
+      "Smith’s Saturday clarification on third-trimester procedures",
+      "Spokesperson statement; NDP response"
+     ],
+     "limits": [
+      "Single outlet."
+     ]
+    }
+   ],
+   "image": {
+    "src": "img/2026-11-29-am/ca-alberta.webp",
+    "width": 800,
+    "height": 450,
+    "alt": "The Alberta Legislature Building, a domed sandstone building, seen across a plaza",
+    "caption": "The Alberta Legislature in Edmonton, pictured in 2024.",
+    "credit": "D. Benjamin Miller",
+    "license": "CC0 (public domain)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Alberta_Legislature_Building%2C_June_7%2C_2024.jpg",
+    "isFilePhoto": true,
+    "year": 2024
+   }
+  },
+  {
+   "id": "ca-aquatics",
+   "region": "ca",
+   "topic": "sports",
+   "ts": "2026-11-28T10:17",
+   "dateLabel": "Nov 28, 2026",
+   "headline": "World Aquatics pulls two 2027 World Cup events out of Montreal over Canada’s entry rules for Russian and Belarusian athletes",
+   "deck": "World Aquatics said on Saturday, Nov. 28, that World Cup diving and artistic swimming events planned for Montreal in early 2027 will not take place there, citing the Canadian government’s position that Russian and Belarusian athletes may enter only if competing as neutrals.",
+   "summary": "World Aquatics said on Saturday, Nov. 28, that World Cup diving and artistic swimming events planned for Montreal in early 2027 will not take place there, citing the Canadian government’s position that Russian and Belarusian athletes may enter only if competing as neutrals, CBC Sports reported. The opening stop of the diving World Cup in February 2027 moves to Mexico, and the artistic swimming World Cup event in April 2027 is off the calendar until a new host is chosen. World Aquatics said it remains committed to competition “free from political intervention” and looks forward to returning to Canada. Diving Plongeon Canada expressed “disappointment,” saying Canadian divers had looked forward to welcoming the world’s best, as the country has done since 2014. CBC noted that Prime Minister Mark Carney said earlier this month that Russian and Belarusian athletes would not be allowed to compete at the world junior hockey championship in Alberta.",
+   "why": "It is a concrete cost of Canada’s stance on Russia: Canadian athletes lose a home event and Montreal loses international competition. Expect the same tension to come up again whenever Canada bids for or hosts world championships.",
+   "label": "Official statement + Reported",
+   "note": "Based on statements quoted by CBC Sports; World Aquatics’ own release was not opened in this run.",
+   "sources": [
+    {
+     "title": "World Aquatics moving 2 World Cup events out of Canada over stance on Russia, Belarus in international sports",
+     "site": "CBC Sports",
+     "date": "Nov 28, 2026",
+     "href": "https://www.cbc.ca/sports/olympics/summer/aquatics/world-cup-aquatics-diving-artistic-swimming-montreal-9.7438213"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://www.cbc.ca/sports/olympics/summer/aquatics/world-cup-aquatics-diving-artistic-swimming-montreal-9.7438213",
+     "publisher": "CBC Sports",
+     "published": "Nov 28, 2026, 10:17 AM ET",
+     "checkedAt": "2026-11-29T06:27:25-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "World Aquatics statement quoted",
+      "Diving stop moved to Mexico; artistic swimming event removed pending new host",
+      "Diving Plongeon Canada response",
+      "Carney’s earlier statement on world juniors"
+     ],
+     "limits": [
+      "Single outlet; World Aquatics’ statement was read only as quoted by CBC."
+     ]
+    }
+   ],
+   "image": {
+    "src": "img/2026-11-29-am/ca-aquatics.webp",
+    "width": 800,
+    "height": 450,
+    "alt": "A large indoor swimming pool with lane ropes under a high roof decorated with banners",
+    "caption": "The Olympic Pool at Montreal’s Olympic Park, pictured in 2019.",
+    "credit": "Dennis G. Jarvis",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:DSC00031_-_Olympic_Pool_%2848120242798%29.jpg",
+    "isFilePhoto": true,
+    "year": 2019
+   }
+  },
+  {
+   "id": "ca-ace",
+   "region": "ca",
+   "topic": "human",
+   "ts": "2026-11-28T17:02",
+   "dateLabel": "Final draw Nov 27, 2026; reported Nov 28",
+   "headline": "After 52 weeks and one card left, a $1.45-million Chase the Ace pot is won in Fort McPherson, N.W.T.",
+   "deck": "Marilyn Chicksi of Tuktoyaktuk flipped the last card in the Peel River Music Festival’s Chase the Ace fundraiser on Friday, Nov. 27, winning $1.45 million in what organizers say may be the biggest pot ever seen in the Northwest Territories, CBC News reported.",
+   "summary": "Marilyn Chicksi of Tuktoyaktuk flipped the last card in the Peel River Music Festival’s Chase the Ace fundraiser on Friday, Nov. 27, winning $1.45 million in what organizers say may be the biggest pot ever seen in the Northwest Territories, CBC News reported. The weekly draw ran for 52 weeks, until only one card was left in the deck. Tickets cost $5 and could only be bought in person in Fort McPherson, a community of about 750; organizers eventually limited buyers to $100,000 worth of tickets, and the winner had to be there to collect. With the Mackenzie River ice crossing closed, some people flew in for the final draw, which was moved out of the too-small hamlet office. Chicksi had already won a weekly consolation prize in October. A University of Alberta statistician put the odds of a game reaching the last card at a little under 2 per cent. Organizers say the proceeds will help them grow the festival; Chicksi told them she plans to share the prize with her mother.",
+   "why": "A small-town fundraiser turned into a territory-wide event, and the organizers’ share could transform a local music festival. It is also a reminder of how lottery-style games can snowball when the pot keeps rolling over.",
+   "label": "Reported",
+   "note": "Single outlet (CBC North). The winner could not be reached by CBC; her plans were relayed by an organizer.",
+   "sources": [
+    {
+     "title": "Final card crowns $1.45M Chase The Ace winner in Fort McPherson, N.W.T.",
+     "site": "CBC News",
+     "date": "Nov 28, 2026",
+     "href": "https://www.cbc.ca/news/canada/final-card-crowns-1-45m-chase-the-ace-winner-in-fort-mcpherson-n-w-t-9.7440595"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://www.cbc.ca/news/canada/final-card-crowns-1-45m-chase-the-ace-winner-in-fort-mcpherson-n-w-t-9.7440595",
+     "publisher": "CBC News",
+     "published": "Nov 28, 2026, 5:02 PM ET",
+     "checkedAt": "2026-11-29T06:27:12-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Chicksi of Tuktoyaktuk won $1.45M on Friday after 52 weeks",
+      "$5 tickets in person; $100,000 limit; community of about 750",
+      "Earlier consolation prize; statistician’s odds; plans to share with her mother"
+     ],
+     "limits": [
+      "Single outlet."
+     ]
+    }
+   ],
+   "image": {
+    "src": "img/2026-11-29-am/ca-ace.webp",
+    "width": 800,
+    "height": 450,
+    "alt": "A small white church with a green roof and steeple behind a white picket fence under a clear sky",
+    "caption": "Fort McPherson, Northwest Territories, pictured in 2005.",
+    "credit": "James Heilman, MD",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:FortMcPhersonNWT.JPG",
+    "isFilePhoto": true,
+    "year": 2005
+   }
+  },
+  {
+   "id": "ca-jays",
+   "region": "ca",
+   "topic": "sports",
+   "ts": "2026-11-28T19:26",
+   "dateLabel": "Reported Nov 28, 2026 (pending physical)",
+   "headline": "Blue Jays reportedly agree to a record US$115-million, five-year deal with reliever Adrián Morejón",
+   "deck": "Left-handed reliever Adrián Morejón has agreed to a five-year, US$115-million contract with the Toronto Blue Jays, a person familiar with the negotiations told The Associated Press on Saturday, Nov. 28 — the most money ever given to a relief pitcher. The deal was subject to a physical and had not been announced by the team.",
+   "summary": "Left-handed reliever Adrián Morejón has agreed to a five-year, US$115-million contract with the Toronto Blue Jays, a person familiar with the negotiations told The Associated Press on Saturday, Nov. 28 — the most money ever given to a relief pitcher. The deal was subject to a physical and had not been announced by the team. The agreement includes a US$15-million signing bonus and tops Edwin Díaz’s US$102-million deal with the Mets, according to the AP report carried by CBC Sports. Morejón, an all-star in 2025 who turns 28 in February, went 9–3 with a 2.86 ERA for San Diego this season and struck out 107 in 86 innings. He turned down the Padres’ qualifying offer, so San Diego gets an extra draft pick and Toronto gives up two of its picks. The Jays, last in the AL East this season a year after reaching Game 7 of the World Series, also announced Kaima Taira’s five-year deal on Friday and have a pending deal with Jazz Chisholm Jr.",
+   "why": "Toronto is spending heavily to bounce back from a last-place season, and a record contract for a setup man — not even a closer — shows how much teams now value elite relievers. Whether that bet pays off won’t be known until next season.",
+   "label": "Reported + Unnamed sources",
+   "note": "The AP report’s average-salary figures are internally inconsistent (US$115 million over five years is US$23 million a year), so they are not repeated here. Not confirmed by the Blue Jays when this edition was prepared.",
+   "sources": [
+    {
+     "title": "Adrian Morejon agrees to 5-year, $115M US deal with Blue Jays, record for reliever: reports (AP)",
+     "site": "CBC Sports",
+     "date": "Nov 28, 2026",
+     "href": "https://www.cbc.ca/sports/baseball/mlb/adrian-morejon-blue-jays-record-contract-9.7440741"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://www.cbc.ca/sports/baseball/mlb/adrian-morejon-blue-jays-record-contract-9.7440741",
+     "publisher": "CBC Sports (Associated Press)",
+     "published": "Nov 28, 2026, 7:26 PM ET",
+     "checkedAt": "2026-11-29T06:27:12-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Five-year, US$115M deal per a person familiar with negotiations; pending physical",
+      "US$15M signing bonus; tops Díaz’s US$102M",
+      "2026 stats; declined qualifying offer; draft-pick compensation",
+      "Taira announcement and pending Chisholm deal"
+     ],
+     "limits": [
+      "Associated Press copy carried by CBC; relies on an unnamed source; average-salary figures in the report do not match the total."
+     ]
+    }
+   ],
+   "image": {
+    "src": "img/2026-11-29-am/ca-jays.webp",
+    "width": 800,
+    "height": 450,
+    "alt": "A left-handed pitcher in a navy uniform follows through on a pitch while a third baseman watches",
+    "caption": "Adrián Morejón pitching in a prospects game in 2017.",
+    "credit": "luvsd (Flickr); crop by 佾珜",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Adri%C3%A1n_Morej%C3%B3n_pitching_in_a_prospects_game_with_third_baseman_Luis_Almanzar.jpg",
+    "isFilePhoto": true,
+    "year": 2017
+   }
+  },
+  {
+   "id": "hk-fire",
+   "region": "hk",
+   "topic": "human",
+   "ts": "2026-11-29T04:36",
+   "dateLabel": "Nov 29, 2026, 5:36 PM HKT (4:36 AM ET) — developing",
+   "headline": "No. 3 alarm fire breaks out at a Tsing Yi warehouse; residents told to shut windows against smoke",
+   "deck": "A fire broke out at a metal warehouse at the junction of Tsing Nam Street and Tsing Yi Road in Tsing Yi South at 5:36 p.m. Hong Kong time on Sunday, Nov. 29, and was raised to a No. 3 alarm at 5:53 p.m., the government said. No casualties had been reported in the latest updates read for this edition.",
+   "summary": "A fire broke out at a metal warehouse at the junction of Tsing Nam Street and Tsing Yi Road in Tsing Yi South at 5:36 p.m. Hong Kong time on Sunday, Nov. 29, and was raised to a No. 3 alarm at 5:53 p.m., the government said. No casualties had been reported in the latest updates read for this edition. Firefighters were using two water jets and two breathing-apparatus teams, according to a government release issued at 6:32 p.m. HKT and RTHK. In a special announcement at 7:01 p.m. HKT, the Fire Services Department said the blaze was at a tin-sheeted warehouse on Tsing Yi Road, that firefighting was still under way, and advised people affected by smoke and an unusual odour carried by the wind to close their doors and windows and stay calm. No cause had been given.",
+   "why": "A No. 3 alarm is a serious fire on Hong Kong’s five-level scale, and the smoke carried far enough for the government to warn residents to shut their windows. It also comes days after the first anniversary of the deadly Tai Po fire and a day after Saturday’s scaffolding fire in Tuen Mun, so fire safety is already in the news.",
+   "label": "Official statement + Reported",
+   "note": "Developing: the fire was still being fought in the last updates read for this edition (7:13 p.m. HKT, 6:13 AM ET). Details may change.",
+   "sources": [
+    {
+     "title": "No. 3 alarm fire in Tsing Yi South (press release)",
+     "site": "Hong Kong government (GovHK)",
+     "date": "Nov 29, 2026",
+     "href": "https://www.info.gov.hk/gia/general/202611/29/P2026112900516.htm"
+    },
+    {
+     "title": "Special announcement on fire in Tsing Yi",
+     "site": "Hong Kong government (GovHK)",
+     "date": "Nov 29, 2026",
+     "href": "https://www.info.gov.hk/gia/general/202611/29/P2026112900550.htm"
+    },
+    {
+     "title": "No. 3 alarm fire sweeps through Tsing Yi warehouse",
+     "site": "RTHK",
+     "date": "Nov 29, 2026",
+     "href": "https://news.rthk.hk/rthk/en/component/k2/1879669-20261129.htm"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112900516.htm",
+     "publisher": "Hong Kong SAR Government",
+     "published": "Nov 29, 2026, 6:32 PM HKT (5:32 AM ET)",
+     "checkedAt": "2026-11-29T06:27:13-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Fire at 5:36 p.m. at metal warehouse; No. 3 alarm at 5:53 p.m.",
+      "Two jets, two breathing-apparatus teams",
+      "No casualties so far"
+     ]
+    },
+    {
+     "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112900550.htm",
+     "publisher": "Hong Kong SAR Government (Fire Services Department)",
+     "published": "Nov 29, 2026, 7:01 PM HKT (6:01 AM ET)",
+     "checkedAt": "2026-11-29T06:27:13-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Tin-sheeted warehouse on Tsing Yi Road",
+      "Firefighting under way",
+      "Advice to close doors and windows"
+     ]
+    },
+    {
+     "url": "https://news.rthk.hk/rthk/en/component/k2/1879669-20261129.htm",
+     "publisher": "RTHK",
+     "published": "Nov 29, 2026, 7:13 PM HKT (6:13 AM ET)",
+     "checkedAt": "2026-11-29T06:27:10-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Same timeline and firefighting resources",
+      "No casualties so far"
+     ],
+     "limits": [
+      "RTHK is Hong Kong’s government-funded public broadcaster; its report closely follows the government release."
+     ]
+    }
+   ],
+   "image": {
+    "src": "img/2026-11-29-am/hk-fire.webp",
+    "width": 800,
+    "height": 450,
+    "alt": "A hilltop view over Tsing Yi island with high-rise estates, bridges and container port under a cloudy sky",
+    "caption": "Tsing Yi island, Hong Kong, pictured in 2008. This is not the warehouse involved.",
+    "credit": "Minghong",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Tsing_Yi_1.jpg",
+    "isFilePhoto": true,
+    "year": 2008
+   }
+  },
+  {
+   "id": "hk-cyber",
+   "region": "hk",
+   "topic": "business",
+   "ts": "2026-11-29T04:57",
+   "dateLabel": "CIC breach Nov 28, 2026; Prudential breach reported Nov 29",
+   "headline": "Two more Hong Kong data breaches: an app holding about 500,000 construction workers’ details, and an insurer’s customer portal",
+   "deck": "The Construction Industry Council said the personal data of some 500,000 registered construction workers may have been exposed after unauthorised access to its app server was discovered on Saturday, Nov. 28, RTHK reported. On Sunday, Nov. 29, the privacy watchdog said it was checking a separate breach at insurer Prudential.",
+   "summary": "The Construction Industry Council said the personal data of some 500,000 registered construction workers may have been exposed after unauthorised access to its app server was discovered on Saturday, Nov. 28, RTHK reported. On Sunday, Nov. 29, the privacy watchdog said it was checking a separate breach at insurer Prudential. Names, dates of birth and ID numbers may have been accessed in the CIC incident, though no financial data was involved, according to the council. The app, used for registration, attendance checks and job searches, has been suspended; the council reported the incident to the police, the Office of the Privacy Commissioner for Personal Data and the Digital Policy Office, brought in outside forensic experts and apologised. Separately, Prudential said unauthorised access to its servicing portal on Thursday, Nov. 26, led to the disclosure of some customer information, but its services were not affected. The privacy commissioner’s office said it had launched a compliance check; the insurer was still working out how many customers were affected and what data was involved.",
+   "why": "Hong Kong ID numbers paired with birth dates are exactly what scammers use to impersonate people, so anyone registered with the CIC should watch for suspicious calls and messages. Coming after the SmartPLAY and Octopus breaches reported earlier this week, it adds pressure on organisations to tighten their systems.",
+   "label": "Official statement + Reported",
+   "note": "Follows the Nov 28 edition’s report on the SmartPLAY and Octopus breaches. Both items here rest on RTHK’s reports of the organisations’ statements.",
+   "sources": [
+    {
+     "title": "App breach may expose 500,000 construction workers",
+     "site": "RTHK",
+     "date": "Nov 28, 2026",
+     "href": "https://news.rthk.hk/rthk/en/component/k2/1879607-20261128.htm"
+    },
+    {
+     "title": "Privacy watchdog probes Prudential data breach",
+     "site": "RTHK",
+     "date": "Nov 29, 2026",
+     "href": "https://news.rthk.hk/rthk/en/component/k2/1879662-20261129.htm"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://news.rthk.hk/rthk/en/component/k2/1879607-20261128.htm",
+     "publisher": "RTHK",
+     "published": "Nov 28, 2026, 7:13 PM HKT (6:13 AM ET)",
+     "checkedAt": "2026-11-29T06:27:04-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "About 500,000 workers’ data potentially exposed",
+      "Names, dates of birth, ID numbers; no financial data",
+      "App suspended; police, privacy office and Digital Policy Office notified"
+     ],
+     "limits": [
+      "RTHK is Hong Kong’s government-funded public broadcaster. Single outlet."
+     ]
+    },
+    {
+     "url": "https://news.rthk.hk/rthk/en/component/k2/1879662-20261129.htm",
+     "publisher": "RTHK",
+     "published": "Nov 29, 2026, 5:57 PM HKT (4:57 AM ET)",
+     "checkedAt": "2026-11-29T06:27:09-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Prudential portal breach on Thursday; some customer information disclosed",
+      "Privacy commissioner compliance check; number affected not yet known"
+     ],
+     "limits": [
+      "Single outlet; Prudential’s website notice was not opened in this run."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hk-tuenmun",
+   "region": "hk",
+   "topic": "human",
+   "ts": "2026-11-29T00:37",
+   "dateLabel": "Fire Nov 28, 2026; officials spoke Nov 29",
+   "headline": "Tuen Mun scaffolding-net fire likely started by a cigarette butt, officials say; labour inspectors to target big scaffolding sites from Monday",
+   "deck": "Secretary for Security Chris Tang said on Sunday, Nov. 29, that Saturday’s fire along a scaffolding net on the Raton Industrial Building in Tuen Mun was likely caused by a cigarette butt, RTHK reported. Labour minister Chris Sun said the Labour Department would begin special inspections of large scaffolding sites on Monday, Nov. 30.",
+   "summary": "Secretary for Security Chris Tang said on Sunday, Nov. 29, that Saturday’s fire along a scaffolding net on the Raton Industrial Building in Tuen Mun was likely caused by a cigarette butt, RTHK reported. Labour minister Chris Sun said the Labour Department would begin special inspections of large scaffolding sites on Monday, Nov. 30. The No. 1 alarm fire started around 2 p.m. Saturday and forced about 200 people to evacuate. “There were many cigarette butts at the scene,” Tang told a Commercial Radio programme, adding that no hot work was under way and arson had preliminarily been ruled out. He said the net met required standards, but fire-retardant nets can still burn if an ignition source persists, and further inspections would follow. Sun said the government would not hesitate to take action against contractors that failed to take reasonable measures to stop smoking; a complete smoking ban at construction sites took effect on July 17, and more than 7,000 sites have been inspected since, he said.",
+   "why": "Last year’s deadly Tai Po fire spread along scaffolding and netting, so even a small, quickly contained net fire now draws top-level official attention. A crackdown on smoking at sites is the government signalling that a cigarette is now treated as a serious fire risk.",
+   "label": "Official statement + Reported",
+   "note": "The Nov 28 edition mentioned this fire only as a minor, contained incident. Both reports are from RTHK.",
+   "sources": [
+    {
+     "title": "Tuen Mun scaffolding fire ‘likely caused by cigarette’",
+     "site": "RTHK",
+     "date": "Nov 29, 2026",
+     "href": "https://news.rthk.hk/rthk/en/component/k2/1879644-20261129.htm"
+    },
+    {
+     "title": "Urgent probe into Tuen Mun scaffolding net fire",
+     "site": "RTHK",
+     "date": "Nov 29, 2026",
+     "href": "https://news.rthk.hk/rthk/en/component/k2/1879648-20261129.htm"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://news.rthk.hk/rthk/en/component/k2/1879644-20261129.htm",
+     "publisher": "RTHK",
+     "published": "Nov 29, 2026, 11:54 AM HKT (Nov 28, 10:54 PM ET)",
+     "checkedAt": "2026-11-29T06:27:06-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Tang: likely a cigarette butt; arson preliminarily ruled out",
+      "No. 1 alarm around 2 p.m.; about 200 evacuated",
+      "Net met standards; further inspections"
+     ],
+     "limits": [
+      "RTHK is Hong Kong’s government-funded public broadcaster."
+     ]
+    },
+    {
+     "url": "https://news.rthk.hk/rthk/en/component/k2/1879648-20261129.htm",
+     "publisher": "RTHK",
+     "published": "Nov 29, 2026, 1:37 PM HKT (12:37 AM ET)",
+     "checkedAt": "2026-11-29T06:27:06-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Labour Department urgent investigation; special inspections from Monday",
+      "Smoking ban since July 17; more than 7,000 sites inspected",
+      "Sun quotes on enforcement"
+     ],
+     "limits": [
+      "RTHK is Hong Kong’s government-funded public broadcaster."
+     ]
+    }
+   ],
+   "image": {
+    "src": "img/2026-11-29-am/hk-tuenmun.webp",
+    "width": 800,
+    "height": 450,
+    "alt": "Bamboo scaffolding wrapped in green netting on the side of a Hong Kong building",
+    "caption": "Bamboo scaffolding with protective netting on a Hong Kong building, pictured in 2013. This is not the building involved.",
+    "credit": "Mike Peel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Bamboo_scaffolding%2C_Hong_Kong_3.jpg",
+    "isFilePhoto": true,
+    "year": 2013
+   }
+  },
+  {
+   "id": "cn-taiwan",
+   "region": "cn",
+   "topic": "politics",
+   "ts": "2026-11-28T23:14",
+   "dateLabel": "Vote Nov 28, 2026; Beijing responded Nov 29 (update to the Nov 28 edition)",
+   "headline": "Taiwan’s KMT holds Taipei against Beijing critic Puma Shen as the ruling DPP gains elsewhere; Beijing says ‘reunification’ is inevitable",
+   "deck": "Taipei Mayor Chiang Wan-an of the Kuomintang (KMT), which favours closer ties with China, won re-election on Saturday, Nov. 28, defeating Puma Shen of the ruling Democratic Progressive Party (DPP), a legislator Beijing has labelled a separatist. The DPP made gains elsewhere, including in Taichung.",
+   "summary": "Taipei Mayor Chiang Wan-an of the Kuomintang (KMT), which favours closer ties with China, won re-election on Saturday, Nov. 28, defeating Puma Shen of the ruling Democratic Progressive Party (DPP), a legislator Beijing has labelled a separatist. The DPP made gains elsewhere, including in Taichung. With almost 90% of polling stations counted, Chiang had about 53.8% to Shen’s 45.6%, AP reported, citing electoral authorities; the BBC said Chiang won nearly 54%. Shen, a former civil-defence organizer, conceded within hours: “There will be times we succeed, and there will be times we fail.” Across Taiwan’s 22 cities and counties, AP reported the DPP won nine, while Al Jazeera (citing AP and Reuters) said 10 — up from five in 2022 either way. The DPP’s Ho Hsin-chun won Taichung, Taiwan’s second-most populous city, from the KMT. On Sunday, China’s Taiwan Affairs Office said that however Taiwan’s politics change, it “cannot stop the historical trend” toward reunification, the BBC reported. Taiwan’s Mainland Affairs Council urged Beijing to talk with the elected government with “no preconditions and equal dignity.”",
+   "why": "These were local races, but they are the main test of party strength before Taiwan’s 2028 presidential election. Beijing avoided its “worst nightmare” of a DPP mayor in the capital, one analyst told the BBC, while the DPP’s gains elsewhere give President Lai Ching-te a firmer base if he seeks a second term.",
+   "label": "Reported + Official statement",
+   "note": "Follows the Nov 28 edition, which reported a partial count. Sources differ on the DPP’s total: AP reports nine of 22 localities, Al Jazeera 10. Vote shares are from a near-complete count.",
+   "sources": [
+    {
+     "title": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China (AP)",
+     "site": "PBS News",
+     "date": "Nov 28, 2026",
+     "href": "https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china"
+    },
+    {
+     "title": "Taiwan’s opposition fends off Beijing critic to hold Taipei mayoralty",
+     "site": "BBC News",
+     "date": "Nov 29, 2026",
+     "href": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo"
+    },
+    {
+     "title": "Taipei mayor Chiang Wan-an re-elected in tight race against Puma Shen (AFP)",
+     "site": "Hong Kong Free Press",
+     "date": "Nov 29, 2026",
+     "href": "https://hongkongfp.com/2026/11/29/taipei-mayor-chiang-wan-an-re-elected-in-tight-race-as-he-fends-off-dpp-challenger-puma-shen/"
+    },
+    {
+     "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+     "site": "Al Jazeera",
+     "date": "Nov 29, 2026",
+     "href": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china",
+     "publisher": "PBS News (Associated Press)",
+     "published": "Nov 28, 2026, 1:47 PM ET",
+     "checkedAt": "2026-11-29T06:27:14-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Chiang re-elected; Shen conceded",
+      "53.8% to 45.6% with almost 90% counted",
+      "DPP won nine of 22; five in 2022"
+     ],
+     "limits": [
+      "Associated Press copy carried by PBS."
+     ]
+    },
+    {
+     "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo",
+     "publisher": "BBC News",
+     "published": "Nov 28, 2026, 8:44 PM ET",
+     "checkedAt": "2026-11-29T06:27:11-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Chiang nearly 54%",
+      "Shen concession quote",
+      "Taiwan Affairs Office and Mainland Affairs Council statements",
+      "Analyst William Yang quote"
+     ]
+    },
+    {
+     "url": "https://hongkongfp.com/2026/11/29/taipei-mayor-chiang-wan-an-re-elected-in-tight-race-as-he-fends-off-dpp-challenger-puma-shen/",
+     "publisher": "Hong Kong Free Press (AFP)",
+     "published": "Nov 28, 2026, 10:41 PM ET",
+     "checkedAt": "2026-11-29T06:27:03-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Tight race; Shen conceded less than four hours after polls closed",
+      "Beijing labelled Shen a ‘separatist’"
+     ],
+     "limits": [
+      "AFP copy carried by HKFP."
+     ]
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains",
+     "publisher": "Al Jazeera (with AP and Reuters)",
+     "published": "Nov 28, 2026, 11:14 PM ET",
+     "checkedAt": "2026-11-29T06:27:10-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "DPP won 10 of 22, up from 2022",
+      "Ho Hsin-chun won Taichung",
+      "Taiwan Affairs Office statement"
+     ],
+     "limits": [
+      "Gives 10 DPP wins where AP gives nine."
+     ]
+    }
+   ],
+   "image": {
+    "src": "img/2026-11-29-am/cn-taiwan.webp",
+    "width": 800,
+    "height": 450,
+    "alt": "The front of Taipei City Hall, a large beige building with a plaza and parked cars in front",
+    "caption": "Taipei City Hall, pictured in 2023.",
+    "credit": "Yu tptw",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Taipei_City_Hall_front_20230417.jpg",
+    "isFilePhoto": true,
+    "year": 2023
+   }
+  },
+  {
+   "id": "cn-airshow",
+   "region": "cn",
+   "topic": "politics",
+   "ts": "2026-11-28T21:10",
+   "dateLabel": "Arrived Nov 28, 2026; air show scheduled Dec 7–13",
+   "headline": "China’s J-35A stealth fighter lands in Zhuhai for its first static display, bearing maker’s markings that hint at exports",
+   "deck": "China’s J-35A stealth fighter arrived in Zhuhai, Guangdong, on Saturday morning, Nov. 28, ahead of its first static display at the 16th China International Aviation and Aerospace Exhibition, state-run Global Times reported, citing CCTV. The air show is scheduled for Dec. 7–13.",
+   "summary": "China’s J-35A stealth fighter arrived in Zhuhai, Guangdong, on Saturday morning, Nov. 28, ahead of its first static display at the 16th China International Aviation and Aerospace Exhibition, state-run Global Times reported, citing CCTV. The air show is scheduled for Dec. 7–13. The jet on display carries the insignia of its developer, the state-owned Aviation Industry Corporation of China (AVIC), rather than the Chinese air force, which observers quoted by Global Times said could mean it is being presented as a potential export. Interesting Engineering reported that the long-delayed MA700, a 70-seat regional turboprop, also arrived for the show after years of development delays and a change of engine. The J-35A made its public flying debut at the previous Zhuhai show in 2024. The 2026 show, which marks the event’s 30th anniversary, was originally planned for Nov. 10–15 before being rescheduled, Global Times reported in July.",
+   "why": "A static display lets foreign delegations see the jet up close, and the AVIC markings suggest China wants to compete with U.S. stealth fighters for overseas buyers. Claims about its performance come from Chinese state media and experts and have not been independently tested.",
+   "label": "State media + Reported",
+   "note": "Performance claims in Global Times come from a Chinese military commentator and are not repeated here as fact. The air show itself has not yet opened.",
+   "sources": [
+    {
+     "title": "China’s J-35A stealth fighter arrives in Zhuhai for first-ever static display, signals technological maturity",
+     "site": "Global Times",
+     "date": "Nov 28, 2026",
+     "href": "https://www.globaltimes.cn/page/202611/1375215.shtml"
+    },
+    {
+     "title": "China puts stealth fighter and long-delayed regional airliner on display",
+     "site": "Interesting Engineering",
+     "date": "Nov 28, 2026",
+     "href": "https://interestingengineering.com/military/china-stealth-fighter-airliner-display"
+    },
+    {
+     "title": "16th China Airshow rescheduled to December 7-13 in Zhuhai, featuring multiple new equipment displays",
+     "site": "Global Times",
+     "date": "Jul 24, 2026",
+     "href": "https://www.globaltimes.cn/page/202607/1366720.shtml"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://www.globaltimes.cn/page/202611/1375215.shtml",
+     "publisher": "Global Times",
+     "published": "Nov 28, 2026, 2:05 PM Beijing time (1:05 AM ET); updated Nov 29",
+     "checkedAt": "2026-11-29T06:29:05-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "J-35A arrived Saturday morning for first static display (citing CCTV)",
+      "AVIC insignia rather than air force; export speculation"
+     ],
+     "limits": [
+      "Global Times is a Chinese state-owned outlet; performance claims come from a commentator it quotes."
+     ]
+    },
+    {
+     "url": "https://interestingengineering.com/military/china-stealth-fighter-airliner-display",
+     "publisher": "Interesting Engineering",
+     "published": "Nov 28, 2026, 9:10 PM ET",
+     "checkedAt": "2026-11-29T06:29:05-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "J-35A first static public appearance; AVIC markings prompted export speculation",
+      "MA700 70-seat turboprop also arrived; years of delays and engine change",
+      "J-35A flying debut at previous show"
+     ]
+    },
+    {
+     "url": "https://www.globaltimes.cn/page/202607/1366720.shtml",
+     "publisher": "Global Times",
+     "published": "Jul 24, 2026",
+     "checkedAt": "2026-11-29T06:29:06-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Show rescheduled to Dec. 7–13; 30th anniversary",
+      "Originally planned for Nov. 10–15"
+     ],
+     "limits": [
+      "Chinese state-owned outlet."
+     ]
+    }
+   ],
+   "image": {
+    "src": "img/2026-11-29-am/cn-airshow.webp",
+    "width": 800,
+    "height": 450,
+    "alt": "A grey fighter jet on static display in front of a hangar with visitors behind barriers",
+    "caption": "A J-10CE fighter on display at the 2024 Zhuhai air show. File photo; not the J-35A.",
+    "credit": "Z3144228",
+    "license": "CC0 (public domain)",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:J-10CE_for_Pakistan_air_force_in_Zhuhai_airshow_2024.jpg",
+    "isFilePhoto": true,
+    "year": 2024
+   }
+  },
+  {
+   "id": "cn-exam",
+   "region": "cn",
+   "topic": "human",
+   "ts": "2026-11-29T05:41",
+   "dateLabel": "Exam held Nov 29, 2026 (Beijing time)",
+   "headline": "About 2.7 million people sit China’s national civil service exam, competing for 35,700 central-government posts",
+   "deck": "About 2.704 million people sat the written exam for China’s central government civil service on Sunday, Nov. 29, at test sites in 248 cities, state media reported — roughly 76 candidates for every post.",
+   "summary": "About 2.704 million people sat the written exam for China’s central government civil service on Sunday, Nov. 29, at test sites in 248 cities, state media reported — roughly 76 candidates for every post. China News Service, citing state broadcaster CCTV, said about 88.6% of those eligible turned up and some 290,000 invigilators and staff worked the exam. Earlier on Sunday, a China News Service report carried by Xinhua said 3.45 million applicants had passed employers’ eligibility checks for 35,700 planned hires — about 97 per post — with the number of posts down by about 2,400 from last year. Some positions drew thousands of applicants each, while others had none, it said. Most applicants must be 18 to 38, raised to 43 for new master’s and doctoral graduates. Authorities also said they would crack down on “exam ring-fencing,” in which groups apply for the same post to scare off rivals and help one person win, and cut the late-entry window to 15 minutes. Scores are due in January 2027.",
+   "why": "The “guokao” is one of the world’s biggest competitive exams, and its popularity is often read as a sign of how young Chinese see the private job market: a stable government job looks more attractive when other work feels uncertain. With fewer posts this year, the odds got longer.",
+   "label": "State media + Official figures",
+   "note": "The two ratios measure different things: about 97:1 is approved applicants per post; about 76:1 is people who actually sat the exam per post. All figures come from Chinese state media.",
+   "sources": [
+    {
+     "title": "2027年度国考公共科目笔试举行 270.4万人参加 (2027 national civil service exam held; 2.704 million take part)",
+     "site": "China News Service (citing CCTV)",
+     "date": "Nov 29, 2026",
+     "href": "https://www.chinanews.com.cn/sh/2026/11-29/10739697.shtml"
+    },
+    {
+     "title": "2027国考今日开考：345万人报名过审，报录比97：1 (2027 national exam opens today: 3.45 million approved applicants, 97:1)",
+     "site": "Xinhua (China News Service report)",
+     "date": "Nov 29, 2026",
+     "href": "https://www.news.cn/20261129/5cfe71d498e54b7a9300dbceb0c58327/c.html"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739697.shtml",
+     "publisher": "China News Service",
+     "published": "Nov 29, 2026, 6:41 PM Beijing time (5:41 AM ET)",
+     "checkedAt": "2026-11-29T06:29:03-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "2.704 million sat the exam in 248 cities",
+      "Attendance about 88.6%; about 76:1; 290,000 staff"
+     ],
+     "limits": [
+      "Chinese state media, relaying CCTV; Chinese-language page."
+     ]
+    },
+    {
+     "url": "https://www.news.cn/20261129/5cfe71d498e54b7a9300dbceb0c58327/c.html",
+     "publisher": "Xinhua (republishing China News Service)",
+     "published": "Nov 29, 2026, 8:02 AM Beijing time (Nov 28, 7:02 PM ET)",
+     "checkedAt": "2026-11-29T06:29:03-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "3.45 million approved applicants for 35,700 posts; about 97:1",
+      "Posts down about 2,400; age limits",
+      "Crackdown on ‘exam ring-fencing’; 15-minute entry cutoff; scores in January 2027"
+     ],
+     "limits": [
+      "Chinese state media; Chinese-language page."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn-leopard",
+   "region": "cn",
+   "topic": "human",
+   "ts": "2026-11-28T09:10",
+   "dateLabel": "Reported Nov 28, 2026",
+   "headline": "Sichuan zoo ends the diet for Pan Baobao, the pot-bellied leopard who went viral as a ‘Zootopia’ lookalike",
+   "deck": "A Sichuan zoo says it has stopped trying to slim down Pan Baobao, an ageing, overweight leopard who became a social-media star in China, because he is now too old to lose weight safely, AFP reported.",
+   "summary": "A Sichuan zoo says it has stopped trying to slim down Pan Baobao, an ageing, overweight leopard who became a social-media star in China, because he is now too old to lose weight safely, AFP reported. The leopard, estimated to be 18 or 19, lives at the Panzhihua Park Zoo in southwestern Sichuan. Videos of him went viral in early 2024 because of his resemblance to Officer Clawhauser, the chubby cheetah in Disney’s 2016 film “Zootopia,” and the crowds he drew led the zoo to enlarge his enclosure and put him on a diet. “Getting him to lose weight is no longer the primary goal,” a zoo employee told AFP by phone, adding that loose skin from age makes him look chubbier and that further dieting “could actually harm his health.” He still eats a vet-designed plan of about a pound of beef a day, plus some chicken.",
+   "why": "A light story with a real point about animal care: as a captive animal ages, the goal shifts from hitting a target weight to keeping it comfortable and healthy. It also shows how online fame can change how a small zoo looks after one animal.",
+   "label": "Reported",
+   "note": "Single source: AFP, as carried by RTHK; the zoo employee was not named.",
+   "sources": [
+    {
+     "title": "Sichuan zoo ends diet for ageing, pudgy star leopard (AFP)",
+     "site": "RTHK",
+     "date": "Nov 28, 2026",
+     "href": "https://news.rthk.hk/rthk/en/component/k2/1879620-20261128.htm"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://news.rthk.hk/rthk/en/component/k2/1879620-20261128.htm",
+     "publisher": "RTHK (AFP)",
+     "published": "Nov 28, 2026, 10:10 PM HKT (9:10 AM ET)",
+     "checkedAt": "2026-11-29T06:27:05-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Zoo stopped the leopard’s diet due to age; estimated 18 or 19",
+      "Went viral in early 2024 as Clawhauser lookalike",
+      "Employee quotes; diet details"
+     ],
+     "limits": [
+      "AFP copy carried by RTHK, Hong Kong’s government-funded broadcaster; unnamed zoo employee; single source."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-spain",
+   "region": "world",
+   "topic": "politics",
+   "ts": "2026-11-29T04:38",
+   "dateLabel": "Voting Nov 29, 2026; polls close 8 PM local (2 PM ET)",
+   "headline": "Spain votes in a snap election that could bring the far right into a national government for the first time since Franco",
+   "deck": "Spaniards are voting on Sunday, Nov. 29, in a snap general election that will decide whether Prime Minister Pedro Sánchez’s Socialist-led government survives. Polls favour the conservative People’s Party, which would likely need the far-right Vox to govern. No results were available when this edition was prepared.",
+   "summary": "Spaniards are voting on Sunday, Nov. 29, in a snap general election that will decide whether Prime Minister Pedro Sánchez’s Socialist-led government survives. Polls favour the conservative People’s Party, which would likely need the far-right Vox to govern. No results were available when this edition was prepared. Pre-election surveys suggested the PP, led by Alberto Núñez Feijóo, would win the most seats but fall short of the 176 needed for a majority in the 350-seat Congress of Deputies, Al Jazeera reported; most projections had the PP and Vox reaching that number together. If Vox, led by Santiago Abascal, joins a government, it would be the first time the far right has been part of one since the end of Franco’s dictatorship in 1975, NPR reported. Sánchez, in power for eight years, called the vote eight months early after his government failed to pass bills on rents and evictions, following protests over the September eviction of an 87-year-old pensioner. Housing and immigration dominated the campaign. Polls close at 8 p.m. local time (2 p.m. ET); exit polls follow immediately, with results expected within hours.",
+   "why": "Spain has been one of Europe’s most prominent left-leaning governments and a loud critic of Israel’s government and of the Trump administration. A PP–Vox government would shift Madrid sharply on immigration and housing policy and add Spain to the list of European countries where the far right shares power.",
+   "label": "Reported",
+   "note": "Voting was under way when this edition was prepared; poll projections are not results.",
+   "sources": [
+    {
+     "title": "Spaniards vote in contentious election that could see far-right gains",
+     "site": "NPR",
+     "date": "Nov 29, 2026",
+     "href": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez"
+    },
+    {
+     "title": "Spain votes in snap election dominated by housing and immigration issues",
+     "site": "Al Jazeera",
+     "date": "Nov 29, 2026",
+     "href": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+     "publisher": "NPR",
+     "published": "Nov 29, 2026, 4:38 AM ET",
+     "checkedAt": "2026-11-29T06:27:14-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Polls opened Sunday; Feijóo leads polls; Vox potential kingmaker",
+      "First far-right role in national government since 1975",
+      "Polls close 8 p.m.; exit polls then"
+     ]
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues",
+     "publisher": "Al Jazeera",
+     "published": "Nov 29, 2026, 3:01 AM ET",
+     "checkedAt": "2026-11-29T06:27:11-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "176 of 350 seats needed; projections for PP and Vox",
+      "Snap election called eight months early after housing bills failed",
+      "Eviction protests; immigration as Vox’s main issue"
+     ]
+    }
+   ],
+   "image": {
+    "src": "img/2026-11-29-am/w-spain.webp",
+    "width": 800,
+    "height": 450,
+    "alt": "The columns and stone facade of Spain’s Congress of Deputies building, with its name carved above the entrance",
+    "caption": "The Congress of Deputies in Madrid, pictured in 2009.",
+    "credit": "Dilema",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Columnas_y_fachada_del_Congreso_de_los_Diputados_de_Espa%C3%B1a.JPG",
+    "isFilePhoto": true,
+    "year": 2009
+   }
+  },
+  {
+   "id": "w-myanmar",
+   "region": "world",
+   "topic": "human",
+   "ts": "2026-11-28T11:53",
+   "dateLabel": "Strikes Nov 26 and Nov 28, 2026",
+   "headline": "Myanmar military air strikes hit a wedding venue and a school, killing dozens, rescuers and the opposition say",
+   "deck": "Myanmar military air strikes on a wedding venue in southern Shan state on Saturday, Nov. 28, killed at least 21 people, rescuers said, days after a strike on a school killed at least 20, according to the exiled opposition government. The military did not comment.",
+   "summary": "Myanmar military air strikes on a wedding venue in southern Shan state on Saturday, Nov. 28, killed at least 21 people, rescuers said, days after a strike on a school killed at least 20, according to the exiled opposition government. The military did not comment. The BBC reported at least 35 people were injured at the wedding site in Moe Bye village; Al Jazeera, citing a rights group, said five of the 21 dead were children. On Thursday, Nov. 26, a strike on a school in In Yon village in Magway region killed students, young monks and teachers, the BBC reported, citing the National Unity Government (NUG). Another strike on Saturday evening hit a residential area of Mrauk-U in Rakhine state, an area controlled by the Arakan Army, reportedly killing more than 10 people and injuring about 20. The strikes come a week after the International Court of Justice found Myanmar committed genocide against its Rohingya minority.",
+   "why": "Air strikes on civilians have been happening almost daily in Myanmar’s civil war since the 2021 coup, and these came days after a landmark international genocide ruling — a sign the ruling has not changed the military’s conduct.",
+   "label": "Reported + Claim",
+   "note": "Casualty figures come from rescuers, a rights group and the opposition NUG and could not be independently verified. Al Jazeera’s item is a short video report. An AFP report read this morning gave higher figures (more than 40 wounded at the wedding; 29 dead at the school, per the NUG), but AFP’s site returned server errors to the link checker afterwards, so it is not cited.",
+   "sources": [
+    {
+     "title": "Myanmar: Dozens killed in military strikes on wedding venue and school",
+     "site": "BBC News",
+     "date": "Nov 28, 2026",
+     "href": "https://www.bbc.co.uk/news/articles/cm752q30q5leo"
+    },
+    {
+     "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+     "site": "Al Jazeera",
+     "date": "Nov 28, 2026",
+     "href": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo",
+     "publisher": "BBC News",
+     "published": "Nov 28, 2026, 11:53 AM ET",
+     "checkedAt": "2026-11-29T06:27:11-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "At least 21 dead, 35 injured at Moe Bye wedding site (rescuers)",
+      "School strike at In Yon: at least 20 dead (NUG)",
+      "Mrauk-U strike; military no comment; ICJ ruling a week earlier"
+     ]
+    },
+    {
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue",
+     "publisher": "Al Jazeera",
+     "published": "Nov 28, 2026",
+     "checkedAt": "2026-11-29T06:29:26-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "At least 21 killed, including five children, at the Moe Bye wedding venue (rights group)"
+     ],
+     "limits": [
+      "Short video page; only the description text was read; no publication time shown."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-bondi",
+   "region": "world",
+   "topic": "human",
+   "ts": "2026-11-29T05:38",
+   "dateLabel": "Announced Nov 29, 2026 (Australian time)",
+   "headline": "Man who wrestled a gun from a Bondi Beach attacker receives Australia’s highest civilian bravery award; three who died are honoured",
+   "deck": "Ahmed Al-Ahmed, who disarmed one of the gunmen in the antisemitic attack at Bondi Beach on Dec. 14, 2025, has been awarded the Cross of Valour, Australia’s highest civilian bravery decoration, Governor-General Sam Mostyn announced. Three people who died trying to protect others received posthumous awards.",
+   "summary": "Ahmed Al-Ahmed, who disarmed one of the gunmen in the antisemitic attack at Bondi Beach on Dec. 14, 2025, has been awarded the Cross of Valour, Australia’s highest civilian bravery decoration, Governor-General Sam Mostyn announced. Three people who died trying to protect others received posthumous awards. Al-Ahmed is only the sixth Australian to receive the Cross of Valour, the governor-general’s office said. Two men opened fire on a Jewish celebration at the beach, killing 15 people and wounding dozens, Al Jazeera reported; Al-Ahmed charged one gunman from behind, seized his rifle and was shot several times. Boris and Sofia Gurman were awarded the Star of Courage and Ruvien Morrison the Bravery Medal; all three died during their actions. Mostyn said Al-Ahmed acted “without thought for his own safety” and acknowledged “the ongoing impact of the injuries” he suffered, adding that “there are many stories of courage and care yet to be told.” The ABC noted the awards come as the attack’s first anniversary approaches.",
+   "why": "The awards are the first formal national recognition of the people who ran toward danger that day, and they land about two weeks before the first anniversary of a mass shooting that killed 15 people. The attack also led to a national gun buyback, tighter licence checks and a crackdown on hate crimes.",
+   "label": "Official statement + Reported",
+   "sources": [
+    {
+     "title": "Australian Bravery Decorations – Bondi Terror Attack",
+     "site": "Governor-General of the Commonwealth of Australia",
+     "date": "Nov 28, 2026",
+     "href": "https://www.gg.gov.au/about-governor-general/media/australian-bravery-decorations-bondi-terror-attack"
+    },
+    {
+     "title": "Bondi Beach attack hero receives Australia’s highest bravery award",
+     "site": "Al Jazeera",
+     "date": "Nov 29, 2026",
+     "href": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award"
+    },
+    {
+     "title": "Bondi Beach terror attack heroes honoured with top bravery awards, as anniversary approaches",
+     "site": "ABC News (Australia)",
+     "date": "Nov 29, 2026",
+     "href": "https://www.abc.net.au/news/2026-11-29/nsw-bondi-beach-terror-attack-bravery-recognised-with-awards/107437660"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://www.gg.gov.au/about-governor-general/media/australian-bravery-decorations-bondi-terror-attack",
+     "publisher": "Office of the Governor-General of Australia",
+     "published": "page dated Nov 28, 2026",
+     "checkedAt": "2026-11-29T06:29:50-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Cross of Valour to Al-Ahmed; sixth Australian recipient",
+      "Star of Courage to Boris and Sofia Gurman; Bravery Medal to Ruvien Morrison (posthumous)",
+      "Mostyn quotes"
+     ],
+     "limits": [
+      "Official statement; the page shows a date but no time."
+     ]
+    },
+    {
+     "url": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award",
+     "publisher": "Al Jazeera",
+     "published": "Nov 29, 2026, 5:38 AM ET",
+     "checkedAt": "2026-11-29T06:27:10-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "15 killed, dozens wounded on Dec. 14",
+      "How Al-Ahmed disarmed a gunman; multiple gunshot wounds",
+      "Gun buyback, licence checks and hate-crime laws after the attack"
+     ]
+    },
+    {
+     "url": "https://www.abc.net.au/news/2026-11-29/nsw-bondi-beach-terror-attack-bravery-recognised-with-awards/107437660",
+     "publisher": "ABC News (Australia)",
+     "published": "Nov 28, 2026, 2:18 PM ET",
+     "checkedAt": "2026-11-29T06:29:51-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Awards announced as the anniversary approaches",
+      "Attack date Dec. 14, 2025; Al-Ahmed comments"
+     ],
+     "limits": [
+      "ABC is Australia’s public broadcaster."
+     ]
+    }
+   ],
+   "image": {
+    "src": "img/2026-11-29-am/w-bondi.webp",
+    "width": 800,
+    "height": 450,
+    "alt": "An aerial view of Bondi Beach’s curved sandy shore and surrounding suburbs beside the ocean",
+    "caption": "Bondi Beach in Sydney, seen from the air in 2012.",
+    "credit": "Maksym Kozlenko",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Bondi_Beach_from_above.jpg",
+    "isFilePhoto": true,
+    "year": 2012
+   }
+  },
+  {
+   "id": "w-davis",
+   "region": "world",
+   "topic": "sports",
+   "ts": "2026-11-28T10:14",
+   "dateLabel": "Semifinal Nov 28, 2026; final scheduled Nov 29",
+   "headline": "Alcaraz and Jódar sweep Britain to put Spain in the Davis Cup final against Italy, ending Leon Smith’s nearly 17 years as GB captain",
+   "deck": "Spain beat Great Britain 2–0 in the Davis Cup semifinals in Bologna on Saturday, Nov. 28, setting up a final against hosts Italy scheduled for Sunday, Nov. 29 — a rematch of the 2025 final.",
+   "summary": "Spain beat Great Britain 2–0 in the Davis Cup semifinals in Bologna on Saturday, Nov. 28, setting up a final against hosts Italy scheduled for Sunday, Nov. 29 — a rematch of the 2025 final. World No. 10 Rafael Jódar beat Cameron Norrie 6–2, 7–5, his third win over Norrie this year, and world No. 3 Carlos Alcaraz then beat Arthur Fery 6–2, 6–1, Tennis Majors and Sky Sports reported. The loss ended Leon Smith’s nearly 17-year run as Britain’s captain; he has led the team since 2010 and won the title in 2015. Alcaraz, who missed last year’s final through injury, said: “It’s a second straight final for us.” Italy, playing without Jannik Sinner, beat Czechia 2–1 on Friday and is going for a fourth straight title. The final is scheduled for 3 p.m. local time (9 a.m. ET) on Sunday.",
+   "why": "Spain now has two top-10 singles players in Alcaraz and the fast-rising Jódar, a strong singles pairing against an Italy side without Sinner. Sunday decides whether Italy’s run of titles continues or Alcaraz adds the one major team trophy missing from his record.",
+   "label": "Reported",
+   "note": "The final had not been played when this edition was prepared.",
+   "sources": [
+    {
+     "title": "Jodar and Alcaraz send Spain past Great Britain into Davis Cup final against Italy",
+     "site": "Tennis Majors",
+     "date": "Nov 28, 2026",
+     "href": "https://www.tennismajors.com/others-news/davis-cup-news/jodar-and-alcaraz-send-spain-past-great-britain-into-davis-cup-final-against-italy-867936.html"
+    },
+    {
+     "title": "Davis Cup tennis: Great Britain beaten in semi-finals as Carlos Alcaraz thrashes Arthur Fery to set up Spain-Italy final",
+     "site": "Sky Sports",
+     "date": "Nov 28, 2026",
+     "href": "https://www.skysports.com/tennis/news/13617448/davis-cup-tennis-great-britain-knocked-out-in-semi-finals-as-carlos-alcaraz-thrashes-arthur-fery-to-set-up-spain-italy-final"
+    }
+   ],
+   "sourceChecks": [
+    {
+     "url": "https://www.tennismajors.com/others-news/davis-cup-news/jodar-and-alcaraz-send-spain-past-great-britain-into-davis-cup-final-against-italy-867936.html",
+     "publisher": "Tennis Majors",
+     "published": "Nov 28, 2026, 10:14 AM ET",
+     "checkedAt": "2026-11-29T06:29:03-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Spain 2–0 GB; Jódar d. Norrie 6–2 7–5; Alcaraz d. Fery 6–2 6–1",
+      "Rankings",
+      "Italy d. Czechia 2–1; final Sunday 3 p.m. CET in Bologna"
+     ]
+    },
+    {
+     "url": "https://www.skysports.com/tennis/news/13617448/davis-cup-tennis-great-britain-knocked-out-in-semi-finals-as-carlos-alcaraz-thrashes-arthur-fery-to-set-up-spain-italy-final",
+     "publisher": "Sky Sports",
+     "published": "Nov 28, 2026, 9:38 AM ET",
+     "checkedAt": "2026-11-29T06:29:27-05:00",
+     "checkedBy": "Donna Daily morning source check, Nov 29 2026",
+     "claimsSupported": [
+      "Smith’s near 17-year tenure ended; captain since 2010; 2015 title",
+      "Alcaraz quote; missed last year’s final",
+      "Italy seeking fourth straight title; no Sinner"
+     ]
+    }
+   ],
+   "image": {
+    "src": "img/2026-11-29-am/w-davis.webp",
+    "width": 800,
+    "height": 450,
+    "alt": "Carlos Alcaraz in a striped shirt standing on a clay court",
+    "caption": "Carlos Alcaraz at the 2025 French Open.",
+    "credit": "Like tears in rain",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourcePage": "https://commons.wikimedia.org/wiki/File:Damir_D%C5%BEumhur_vs_Carlos_Alcaraz%2C_2025_Roland_Garros%2C_2025-05-30_%28661%29.jpg",
+    "isFilePhoto": true,
+    "year": 2025
+   }
+  }
+ ]
+}

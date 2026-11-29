@@ -1,0 +1,277 @@
+{
+ "edition": "2026-11-29-am",
+ "ranAt": "2026-11-29T06:45:33-05:00",
+ "method": "HTTP GET with a mobile browser user-agent; follows redirects",
+ "results": [
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.cbc.ca/news/world/netanyahu-eisenkot-israel-unity-government-9.7440662",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6057076/beach-boys-co-founder-mike-love-dies-obit",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/11/28/nx-s1-6056410/united-fidelity-bank-failure-first-citizens",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.fdic.gov/news/press-releases/2026/first-citizens-bank-trust-company-raleigh-north-carolina-assumes",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.pbs.org/newshour/nation/postponed-macys-100th-thanksgiving-day-parade-gets-a-do-over-with-100-balloons-and-1000-clowns",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:34-05:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.pbs.org/newshour/politics/the-supreme-court-will-decide-whether-assault-weapons-bans-violate-the-second-amendment",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.scotusblog.com/cases/viramontes-v-cook-county/",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.cbc.ca/sports/soccer/concacaf-women-canada-panama-quarterfinal-soccer-november-28-9.7438231",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.cbc.ca/news/canada/calgary/alberta-premier-danielle-smith-ucp-separation-agm-9.7440390",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.cbc.ca/news/canada/calgary/danielle-smith-walks-back-health-minister-s-comments-on-abortion-review-9.7440565",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.cbc.ca/sports/olympics/summer/aquatics/world-cup-aquatics-diving-artistic-swimming-montreal-9.7438213",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.cbc.ca/news/canada/final-card-crowns-1-45m-chase-the-ace-winner-in-fort-mcpherson-n-w-t-9.7440595",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.cbc.ca/sports/baseball/mlb/adrian-morejon-blue-jays-record-contract-9.7440741",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112900516.htm",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.info.gov.hk/gia/general/202611/29/P2026112900550.htm",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:34-05:00"
+  },
+  {
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1879669-20261129.htm",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:34-05:00"
+  },
+  {
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1879607-20261128.htm",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:34-05:00"
+  },
+  {
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1879662-20261129.htm",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:34-05:00"
+  },
+  {
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1879644-20261129.htm",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1879648-20261129.htm",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:34-05:00"
+  },
+  {
+   "url": "https://www.pbs.org/newshour/world/taiwans-opposition-keeps-control-of-taipei-in-local-elections-closely-watched-by-china",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://hongkongfp.com/2026/11/29/taipei-mayor-chiang-wan-an-re-elected-in-tight-race-as-he-fends-off-dpp-challenger-puma-shen/",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.globaltimes.cn/page/202611/1375215.shtml",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://interestingengineering.com/military/china-stealth-fighter-airliner-display",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.globaltimes.cn/page/202607/1366720.shtml",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.chinanews.com.cn/sh/2026/11-29/10739697.shtml",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.news.cn/20261129/5cfe71d498e54b7a9300dbceb0c58327/c.html",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://news.rthk.hk/rthk/en/component/k2/1879620-20261128.htm",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:34-05:00"
+  },
+  {
+   "url": "https://www.npr.org/2026/11/29/nx-s1-6054116/spain-vote-election-far-right-gains-sanchez",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:34-05:00"
+  },
+  {
+   "url": "https://www.gg.gov.au/about-governor-general/media/australian-bravery-decorations-bondi-terror-attack",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.abc.net.au/news/2026-11-29/nsw-bondi-beach-terror-attack-bravery-recognised-with-awards/107437660",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.tennismajors.com/others-news/davis-cup-news/jodar-and-alcaraz-send-spain-past-great-britain-into-davis-cup-final-against-italy-867936.html",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  },
+  {
+   "url": "https://www.skysports.com/tennis/news/13617448/davis-cup-tennis-great-britain-knocked-out-in-semi-finals-as-carlos-alcaraz-thrashes-arthur-fery-to-set-up-spain-italy-final",
+   "status": 200,
+   "tag": "OK",
+   "checkedAt": "2026-11-29T06:45:33-05:00"
+  }
+ ]
+}
