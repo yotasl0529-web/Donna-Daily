@@ -801,6 +801,13 @@ fs.writeFileSync(path.join(TMP,'.nojekyll'),'');
 // copy every edition's photos (data/img/** -> public/img/**) so archived editions keep their images
 let nImg=0; (function cp(src,dst){ if(!fs.existsSync(src)) return; for(const d of fs.readdirSync(src,{withFileTypes:true})){ const a=path.join(src,d.name), b=path.join(dst,d.name);
   if(d.isDirectory()) cp(a,b); else if(IMG_EXT.test(d.name)){ fs.mkdirSync(dst,{recursive:true}); fs.copyFileSync(a,b); nImg++; } } })(IMG_DIR, path.join(TMP,'img'));
+// Keep the Duse study site across rebuilds. Source: data/duse/ (HTML only). Served at /duse/. Not part of the news.
+const DUSE_SRC = path.join(DATA,'duse');
+if (fs.existsSync(DUSE_SRC)) {
+  (function cpDuse(src,dst){ fs.mkdirSync(dst,{recursive:true}); for(const d of fs.readdirSync(src,{withFileTypes:true})){ const a=path.join(src,d.name), b=path.join(dst,d.name);
+    if(d.isDirectory()) cpDuse(a,b); else fs.copyFileSync(a,b); } })(DUSE_SRC, path.join(TMP,'duse'));
+  console.log('DUSE OK → public/duse/');
+}
 // atomic-ish swap
 const OLD = OUT+'-old'; fs.rmSync(OLD,{recursive:true,force:true});
 if(fs.existsSync(OUT)) fs.renameSync(OUT, OLD);

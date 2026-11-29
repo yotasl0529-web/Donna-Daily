@@ -85,3 +85,6 @@ Aim to give the lead and most stories a photo. Skip a story rather than bend the
 
 Commons lookup that returns licence/author/thumbnail in one call:
 `https://commons.wikimedia.org/w/api.php?action=query&format=json&titles=File:NAME&prop=imageinfo&iiprop=extmetadata|url|size&iiurlwidth=1280` (read `LicenseShortName`, `LicenseUrl`, `Artist`, `Credit`; send a descriptive User-Agent).
+
+## Duse study site
+`duse/` is a kept folder. Source: `_build/data/duse/`. Served at `/duse/`. It must not be deleted. The build copies `data/duse/` into `public/duse/` before swapping `public/`, so a later edition rebuild does not remove it. It is not part of the news and is not linked from the front page.

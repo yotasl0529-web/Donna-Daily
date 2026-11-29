@@ -1,0 +1,106 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#ffffff">
+<title>Key ideas · Duse Study</title><style>
+:root{--ink:#121212;--paper:#fff;--muted:#555;--rule:#dedede;--soft:#f6f5f2;--red:#B0102A;--brand:#C8102E;
+--serif:Georgia,"Times New Roman",Times,serif;--sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-padding-top:56px}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--sans);overflow-wrap:break-word;padding-bottom:env(safe-area-inset-bottom)}
+a{color:inherit}p{margin:0 0 10px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.wrap{max-width:860px;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left)) 0 max(16px,env(safe-area-inset-right))}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:#fff;padding:8px;z-index:40}
+.mast{border-top:4px solid var(--brand);border-bottom:1px solid var(--rule)}
+.mast .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 12px;min-height:52px}
+.logo{display:inline-flex;align-items:center;min-height:44px;font:900 23px/1 "Arial Black","Helvetica Neue",Arial,sans-serif;letter-spacing:-.8px;text-transform:uppercase;text-decoration:none;color:var(--ink);white-space:nowrap}
+.logo span{display:inline-block;background:var(--brand);color:#fff;padding:2px 5px;margin-left:4px;transform:skewX(-8deg)}
+.sub{font:italic 14px/1.3 var(--serif);color:var(--muted);padding:2px 0 8px;flex:1 0 100%}
+@media(min-width:700px){.mast .wrap{min-height:64px;flex-wrap:nowrap}.sub{flex:0 1 auto;padding:0;text-align:right}}
+nav.chips{position:sticky;top:0;z-index:20;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);background:#fff}
+nav.chips .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 2px}
+.chip{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0 3px;font:600 15px/1.1 var(--sans);text-decoration:none;color:var(--ink);border-bottom:3px solid transparent;white-space:nowrap}
+.chip:hover{color:var(--red)}
+.chip[aria-current=page]{border-bottom-color:var(--red);color:var(--red);background:var(--soft)}
+@media(max-width:374px){.chip{font-size:13.5px;padding:0 1px}}
+.jd{margin:10px 0 0;border:1px solid var(--rule);border-radius:6px;padding:0 12px;background:var(--soft)}
+.jd>summary{display:flex;align-items:center;justify-content:space-between;min-height:48px;font:700 15px/1.2 var(--sans);cursor:pointer;list-style:none}
+.jd>summary::-webkit-details-marker{display:none}
+.jd>summary::after{content:"";width:8px;height:8px;border-right:2px solid var(--red);border-bottom:2px solid var(--red);transform:rotate(45deg) translateY(-2px)}
+.jd[open]>summary::after{transform:rotate(-135deg)}
+.jd .jumps{margin:0 0 12px}
+.edline{font:14px/1.4 var(--sans);color:var(--muted);padding:10px 0 4px}
+.kicker,.sec-label{font:700 12px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.08em;color:var(--red)}
+h1,h2,h3{font-family:var(--serif);font-weight:700;color:var(--ink)}
+h1.lead{font-size:clamp(30px,18px + 2.2vw,44px);line-height:1.1;letter-spacing:-.4px;margin:4px 0 8px}
+.deck{font:18px/1.5 var(--sans);margin:0 0 10px}
+h2.sec{font:700 13px/1.2 var(--sans);text-transform:uppercase;letter-spacing:.1em;margin:30px 0 0;padding:10px 0 8px;border-top:2px solid var(--ink);display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+h2.sec .count{font-weight:500;letter-spacing:.02em;text-transform:none;color:var(--muted);font-size:13px;white-space:nowrap}
+h2.era{font-size:24px;line-height:1.2;margin:4px 0 4px}
+.eradeck{color:var(--muted);font-size:16px;margin:0 0 6px}
+.jumps{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 4px;padding:0;list-style:none}
+.jumps a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border:1px solid #8a8a8a;border-radius:999px;font:600 14.5px/1.1 var(--sans);text-decoration:none;background:#fff}
+.jumps a:hover{border-color:var(--red);color:var(--red)}
+.jumps .n{color:var(--muted);font-weight:500;font-size:13px;margin-left:6px}
+ol.tl{list-style:none;margin:0;padding:0}
+.ev{display:grid;grid-template-columns:1fr;gap:2px 16px;padding:12px 0;border-bottom:1px solid var(--rule)}
+.ev .when{font:700 14px/1.3 var(--sans);color:var(--red)}
+.ev h3{font-size:20px;line-height:1.25;margin:0 0 4px}
+.ev p{font-size:16.5px;margin:0 0 4px}
+.pg{font:13.5px/1.4 var(--sans);color:var(--muted)}
+@media(min-width:700px){.ev{grid-template-columns:150px minmax(0,1fr)}.ev .when{padding-top:4px}}
+.lab{display:inline-block;font:700 11px/1.3 var(--sans);text-transform:uppercase;letter-spacing:.06em;padding:1px 6px;border:1px solid #767676;border-radius:2px;color:var(--ink);vertical-align:2px;margin-right:6px}
+.lab-claim{border-color:var(--red);color:var(--red)}
+.lab-you{background:var(--ink);border-color:var(--ink);color:#fff}
+.why{margin:10px 0;padding:2px 0 2px 12px;border-left:3px solid var(--red);font:16.5px/1.5 var(--serif);font-style:italic}
+.why .wl{display:block;font:700 11.5px/1.4 var(--sans);font-style:normal;text-transform:uppercase;letter-spacing:.07em;color:var(--red)}
+.card{padding:14px 0;border-bottom:1px solid var(--rule)}
+.card h3{font-size:21px;line-height:1.22;margin:2px 0 6px}
+.card p{font-size:16.5px}
+dl.who{margin:0}
+.who div{padding:10px 0;border-bottom:1px solid var(--rule)}
+.who dt{font:700 18px/1.3 var(--serif)}
+.who dd{margin:2px 0 0;font-size:16px}
+details.more{margin:4px 0 0;border-bottom:1px solid var(--rule)}
+details.more>summary{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:48px;font:700 19px/1.25 var(--serif);cursor:pointer;list-style:none;padding:6px 0}
+details.more>summary::-webkit-details-marker{display:none}
+details.more>summary::after{content:"";flex:0 0 auto;width:8px;height:8px;border-right:2px solid var(--red);border-bottom:2px solid var(--red);transform:rotate(45deg) translateY(-2px);margin-right:4px}
+details.more[open]>summary::after{transform:rotate(-135deg) translateY(-1px)}
+details.more .pg{display:block;font-weight:400}
+details.more .body{padding:0 0 10px}
+.note{padding:12px 14px;background:var(--soft);border-left:3px solid var(--ink);font-size:15.5px;margin:14px 0}
+.note.red{border-left-color:var(--red)}
+ul.plain{padding-left:20px;margin:6px 0}ul.plain li{margin:4px 0;font-size:16.5px}
+footer{margin:36px 0 0;border-top:2px solid var(--ink);padding:14px 0 40px;font:14px/1.5 var(--sans);color:var(--muted)}
+footer a{color:var(--red);font-weight:600}
+.top{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));min-height:44px;min-width:44px;padding:0 14px;border-radius:999px;border:1px solid var(--ink);background:#fff;font:700 14px var(--sans);color:var(--ink);text-decoration:none;display:none;align-items:center;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.top.on{display:inline-flex}
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="mast"><div class="wrap"><a class="logo" href="index.html" aria-label="Duse Study, timeline">Duse<span>Study</span></a>
+<div class="sub">The Mystic in the Theatre · Eva Le Gallienne, 1966</div></div></header>
+<nav class="chips" aria-label="Sections"><div class="wrap"><a class="chip" href="index.html">Timeline</a><a class="chip" href="chapter-2.html">Ch. 2</a><a class="chip" href="life.html">Life</a><a class="chip" href="index.html#who">Who&#x27;s who</a><a class="chip" href="ideas.html" aria-current="page">Ideas</a><a class="chip" href="for-you.html">For you</a></div></nav>
+<main id="main"><div class="wrap"><div class="edline"><b>Key ideas</b> · one line each, with pages</div>
+<div class="kicker">Key ideas</div><h1 class="lead">The big ideas, one line each</h1>
+<h2 class="sec"><span>Ideas</span><span class="count">16</span></h2>
+<div class="card"><h3>The state of grace</h3><p>Total absorption in a role, first felt at 14 as Juliet; what she chased all her life, on stage and then inside herself.</p><div class="pg">Book pp. 15–16, 58–59</div></div>
+<div class="card"><h3>Self-naughting</h3><p>Getting the ego out of the way so something bigger can come through. The core of chapter 2.</p><div class="pg">Book pp. 19, 22</div></div>
+<div class="card"><h3>You need an ego to lose one</h3><p>Her fierce temper and pride weren&#x27;t the opposite of her greatness; they were the raw material.</p><div class="pg">Book pp. 19–20</div></div>
+<div class="card"><h3>Invisible technique</h3><p>Every moment looked brand new, yet was planned and barely changed night to night.</p><div class="pg">Book pp. 20–21</div></div>
+<div class="card"><h3>The &quot;something else&quot;</h3><p>A quality under her skill that audiences felt and couldn&#x27;t name.</p><div class="pg">Book p. 21</div></div>
+<div class="card"><h3>It is given to me</h3><p>She felt her best work came through her, not from her; she was its representative.</p><div class="pg">Book pp. 23–24</div></div>
+<div class="card"><h3>Let me serve</h3><p>Her prayer before playing; she kept acting in 1921 because she could still serve.</p><div class="pg">Book pp. 24, 62</div></div>
+<div class="card"><h3>Theatre as a sacred art</h3><p>Equal to music, painting and poetry, close to religion, meant to wake people up.</p><div class="pg">Book p. 18</div></div>
+<div class="card"><h3>Theatre is the hardest place to stay humble</h3><p>Applause, press, money and flattery tempt you to love your gifts and forget the giver.</p><div class="pg">Book pp. 22–23</div></div>
+<div class="card"><h3>Hard training = solid craft</h3><p>Her childhood on the road left no room for ego and gave her full command of craft by her mid-20s.</p><div class="pg">Book pp. 28–29</div></div>
+<div class="card"><h3>Be inspired, don&#x27;t copy</h3><p>Sarah Bernhardt freed her to be more herself, not to imitate.</p><div class="pg">Book pp. 35–36</div></div>
+<div class="card"><h3>&quot;I must work, I must learn!&quot;</h3><p>Her lifelong cry; success only made her work harder.</p><div class="pg">Book p. 37</div></div>
+<div class="card"><h3>&quot;From seven to eleven I belong to the public.&quot;</h3><p>Her private life was hers; judge her work.</p><div class="pg">Book pp. 42–43</div></div>
+<div class="card"><h3>Still small voice vs. army with banners</h3><p>Sarah won instantly; Duse slowly and more deeply.</p><div class="pg">Book pp. 50–51</div></div>
+<div class="card"><h3>Disenchantment</h3><p>She quit at 51 because her ideal of theatre outran what she could achieve, not because she failed.</p><div class="pg">Book pp. 58–59</div></div>
+<div class="card"><h3>Person vs. artist</h3><p>Capricious as a woman, always consistent as an artist; gossip and the work are kept apart.</p><div class="pg">Book pp. 23, 74</div></div>
+<footer><p><b>Personal study guide.</b> Original plain-language paraphrases written for Derek, not the book's text. Page numbers follow the 1966 edition as shown in Derek's Internet Archive copy. On later life entries (about pp. 42–69), a page number may be off by one from the printed page.</p>
+<p>Covers pp. 8–69 and 74–75 so far. Not yet sent: pp. 1–7, 70–73, and 76 to the end. <a href="for-you.html#gaps">What's missing</a></p>
+<p>Labels: <span class="lab">Book</span> Le Gallienne's account · <span class="lab lab-claim">Claim</span> someone else's claim the book reports · <span class="lab lab-you">For you</span> study-guide take, not the book.</p></footer>
+</div></main><a class="top" href="#main">Back to top</a><script>
+(function(){var b=document.querySelector('.top');if(!b)return;function f(){b.classList.toggle('on',window.scrollY>900)}window.addEventListener('scroll',f,{passive:true});f();})();
+</script></body></html>
